@@ -9,6 +9,11 @@ Los cambios más recientes de La Ficha, del más nuevo al más antiguo. Cuando s
 
 ## Noviembre de 2026
 
+### 25 de noviembre: fichas en PDF para imprimir
+
+- Cada ficha tiene un botón **PDF** en su barra (junto a Estudiado y Guardar). Abre la ventana de impresión: elige **Guardar como PDF** para descargarla o tu impresora para imprimirla.
+- Diseño pensado para papel: encabezado con la especialidad, la fecha de revisión y un **código QR** a la versión en línea; número de página en cada hoja; recuadros sin fondo para ahorrar tinta; tablas que no se salen del margen; diagramas de tamaño contenido; respuestas del repaso incluidas y referencias en dos columnas.
+
 ### 21 de noviembre: licencia y reporte de errores
 
 - **Reportar un error**: al final de cada página con ficha, antes de las referencias, hay un botón que abre un formulario en GitHub con la página ya completada (necesita una cuenta de GitHub, gratuita).
