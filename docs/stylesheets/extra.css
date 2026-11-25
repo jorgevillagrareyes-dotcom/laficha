@@ -936,7 +936,7 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
   .md-typeset tr, .md-typeset img, .md-typeset svg { break-inside: avoid; }
   .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table { overflow: visible !important; margin: 0 !important; padding: 0 !important; display: block; width: 100%; }
   .md-typeset table:not([class]) { table-layout: auto; max-width: 100%; }
-  .md-typeset table:not([class]) th, .md-typeset table:not([class]) td { overflow-wrap: anywhere; hyphens: auto; }
+  .md-typeset table:not([class]) th, .md-typeset table:not([class]) td { overflow-wrap: anywhere; hyphens: auto; white-space: normal !important; min-width: 0 !important; }
   /* Recuadros y tablas largas se pueden dividir entre hojas (el tema los mantiene enteros y deja hojas a medio llenar);
      lo que no se corta son las filas, las figuras y las preguntas de repaso */
   .md-typeset .admonition, .md-typeset details:not(.repaso), .md-typeset table, .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table, .md-typeset ul, .md-typeset ol, .md-typeset blockquote { break-inside: auto !important; }
