@@ -934,7 +934,13 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
   .md-typeset table:not([class]) td { padding: 1.1mm 1.6mm; border-top: 0.4pt solid #c8c8c2; }
   .md-typeset thead { display: table-header-group; }
   .md-typeset tr, .md-typeset img, .md-typeset svg { break-inside: avoid; }
-  .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table { overflow: visible !important; margin: 0; }
+  .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table { overflow: visible !important; margin: 0 !important; padding: 0 !important; display: block; width: 100%; }
+  .md-typeset table:not([class]) { table-layout: auto; max-width: 100%; }
+  .md-typeset table:not([class]) th, .md-typeset table:not([class]) td { overflow-wrap: anywhere; hyphens: auto; }
+  /* Recuadros y tablas largas se pueden dividir entre hojas (el tema los mantiene enteros y deja hojas a medio llenar);
+     lo que no se corta son las filas, las figuras y las preguntas de repaso */
+  .md-typeset .admonition, .md-typeset details:not(.repaso), .md-typeset table, .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table, .md-typeset ul, .md-typeset ol, .md-typeset blockquote { break-inside: auto !important; }
+  .md-typeset li { break-inside: avoid; }
 
   /* Figuras y diagramas: tamaño contenido y sin cortar */
   .md-typeset figure, .md-typeset .mermaid, .md-typeset pre.mermaid { break-inside: avoid; margin: 2mm auto 2.5mm; }
