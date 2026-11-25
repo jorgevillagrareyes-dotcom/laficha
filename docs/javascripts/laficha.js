@@ -54,12 +54,15 @@
   function impresion() {
     var abiertas = [];
     window.addEventListener("beforeprint", function () {
+      aplicarOpcionesPdf(opcionesPdf());
+      prepararImpresion();
       abiertas = [];
       document.querySelectorAll("details").forEach(function (d) {
         if (!d.open) { abiertas.push(d); d.open = true; }
       });
     });
     window.addEventListener("afterprint", function () {
+      terminarImpresion();
       abiertas.forEach(function (d) { d.open = false; });
     });
   }
@@ -138,7 +141,10 @@
       '<button type="button" class="lf-btn" data-lista="guardados"><span class="lf-ico"></span>Guardar</button>' +
       '<span class="lf-sep"></span>' +
       '<button type="button" class="lf-btn lf-letra" data-paso="-0.1" title="Letra más pequeña">A−</button>' +
-      '<button type="button" class="lf-btn lf-letra" data-paso="0.1" title="Letra más grande">A+</button>';
+      '<button type="button" class="lf-btn lf-letra" data-paso="0.1" title="Letra más grande">A+</button>' +
+      '<span class="lf-sep"></span>' +
+      '<button type="button" class="lf-btn" data-pdf title="Descargar en PDF o imprimir">' +
+      '<svg class="lf-ico-pdf" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>PDF</button>';
     h1.parentNode.insertBefore(barra, h1.nextSibling);
     function pintar() {
       barra.querySelectorAll("[data-lista]").forEach(function (b) {
@@ -158,6 +164,8 @@
         if (lista[clave]) delete lista[clave]; else lista[clave] = { titulo: titulo, fecha: Date.now() };
         guardar(nombre, lista);
         pintar();
+      } else if (b.hasAttribute("data-pdf")) {
+        abrirPdf();
       } else if (b.hasAttribute("data-paso")) {
         var escala = Math.round(Math.min(1.4, Math.max(0.8, leer("escala", 1) + parseFloat(b.getAttribute("data-paso")))) * 10) / 10;
         guardar("escala", escala);
@@ -247,6 +255,126 @@
       var previo = leer("offline", 0);
       if (previo) estado.textContent = "Última descarga: " + new Date(previo).toLocaleDateString("es-CL") + ". Vuelve a descargar para actualizar.";
     }).catch(function () { caja.innerHTML = ""; });
+  }
+
+  // Versión para imprimir o guardar en PDF (botón "PDF" de la barra de estudio).
+  // Usa la ventana de impresión del navegador (texto nítido y seleccionable, sin servidor);
+  // el diseño de papel está en extra.css (@media print). Opciones guardadas en este navegador.
+  var PDF_DEF = { repaso: "con", ref: true, fig: true, tam: "normal" };
+  function opcionesPdf() { var o = leer("pdf", {}); for (var k in PDF_DEF) if (!(k in o)) o[k] = PDF_DEF[k]; return o; }
+  function aplicarOpcionesPdf(o) {
+    var c = document.documentElement.classList;
+    c.toggle("lf-imp-sinresp", o.repaso === "sin");
+    c.toggle("lf-imp-sinrepaso", o.repaso === "no");
+    c.toggle("lf-imp-sinref", !o.ref);
+    c.toggle("lf-imp-sinfig", !o.fig);
+    c.toggle("lf-imp-compacto", o.tam === "compacto");
+  }
+  var qrCargado = null;
+  function cargarQr() {
+    if (window.qrcode) return Promise.resolve();
+    if (!qrCargado) qrCargado = new Promise(function (ok) {
+      var sc = document.createElement("script");
+      sc.src = BASE + "javascripts/vendor/qrcode.js";
+      sc.onload = ok; sc.onerror = ok;
+      document.head.appendChild(sc);
+    });
+    return qrCargado;
+  }
+  function urlPagina() {
+    var can = document.querySelector("link[rel='canonical']");
+    return (can && can.href) || location.href.split("#")[0];
+  }
+  function campoFicha(nombre) {
+    var r = "";
+    document.querySelectorAll(".md-typeset .ficha p").forEach(function (p) {
+      var s = p.querySelector("strong");
+      if (s && s.textContent.trim().toLowerCase() === nombre) r = p.textContent.replace(s.textContent, "").trim();
+    });
+    return r;
+  }
+  var MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  function prepararImpresion() {
+    var art = document.querySelector(".md-content .md-typeset");
+    var h1 = art && art.querySelector("h1");
+    if (!art || !h1 || !document.querySelector(".md-typeset .ficha")) return;
+    var titulo = h1.textContent.replace(/¶$/, "").trim();
+    var url = urlPagina();
+    var d = new Date();
+    var hoyTxt = d.getDate() + " de " + MESES[d.getMonth()] + " de " + d.getFullYear();
+    var area = campoFicha("subespecialidad") || campoFicha("área") ||
+      (campoFicha("procedimiento") ? "Procedimientos" : campoFicha("exámenes") ? "Valores de referencia" :
+       campoFicha("punto de la indicación") ? "Indicaciones al hospitalizado" : "");
+    area = area.split(/ · |\. /)[0];
+    if (area.length > 70) area = area.slice(0, 68) + "…";
+    var revisado = campoFicha("revisado");
+    var cab = art.querySelector(".lf-imp-cab");
+    if (!cab) { cab = document.createElement("div"); cab.className = "lf-imp-cab"; art.insertBefore(cab, art.firstChild); }
+    var qr = "";
+    if (window.qrcode) {
+      try { var q = window.qrcode(0, "M"); q.addData(url); q.make(); qr = q.createSvgTag({ cellSize: 2, margin: 0, scalable: true }); } catch (e) { qr = ""; }
+    }
+    var corta = url.replace(/^https?:\/\//, "").replace(/\.html$/, "");
+    cab.innerHTML = "<div class='lf-imp-marca'><div class='lf-imp-sitio'>La Ficha</div>" +
+      (area ? "<div class='lf-imp-area'>" + area.replace(/</g, "&lt;") + "</div>" : "") +
+      "<div class='lf-imp-fechas'>" + (revisado ? "Revisado: " + revisado + " · " : "") + "Impreso el " + hoyTxt + "</div></div>" +
+      "<div class='lf-imp-qr'><span><strong>Versión actualizada</strong>" + (qr ? "Escanea el código" : corta.replace(/</g, "&lt;")) + "</span>" + qr + "</div>";
+    var pie = art.querySelector(".lf-imp-pie");
+    if (!pie) { pie = document.createElement("div"); pie.className = "lf-imp-pie"; art.appendChild(pie); }
+    pie.innerHTML = "<strong>La Ficha</strong> · Resumen elaborado por Jorge Villagra Reyes, estudiante de medicina de la Universidad de Valparaíso, con apoyo de IA a partir de guías clínicas. " +
+      "Material de estudio: verificar siempre las dosis y los criterios en la guía original. " +
+      "Licencia CC BY-NC-SA 4.0. Versión en línea: " + url.replace(/</g, "&lt;");
+    var est = document.getElementById("lf-imp-pagina");
+    if (!est) { est = document.createElement("style"); est.id = "lf-imp-pagina"; document.head.appendChild(est); }
+    var t = ("La Ficha · " + titulo).replace(/\\/g, "").replace(/"/g, "'");
+    if (t.length > 90) t = t.slice(0, 88) + "…";
+    est.textContent = '@page { @bottom-left { content: "' + t + '"; font: 7pt "Source Sans 3", sans-serif; color: #666; } ' +
+      '@bottom-right { content: "Página " counter(page) " de " counter(pages); font: 7pt "Source Sans 3", sans-serif; color: #666; } }';
+    // En modo oscuro, imprimir en claro
+    var esq = document.body.getAttribute("data-md-color-scheme");
+    if (esq && esq !== "default") { document.body.setAttribute("data-lf-esquema", esq); document.body.setAttribute("data-md-color-scheme", "default"); }
+  }
+  function terminarImpresion() {
+    var esq = document.body.getAttribute("data-lf-esquema");
+    if (esq) { document.body.setAttribute("data-md-color-scheme", esq); document.body.removeAttribute("data-lf-esquema"); }
+  }
+  function abrirPdf() {
+    var dlg = document.querySelector("dialog.lf-pdf");
+    if (!dlg) {
+      dlg = document.createElement("dialog");
+      dlg.className = "lf-pdf";
+      dlg.innerHTML = "<form method='dialog'>" +
+        "<h2>Descargar o imprimir</h2>" +
+        "<p class='lf-pdf-sub'>Una versión de esta ficha pensada para papel: con encabezado, código QR a la versión en línea y número de página.</p>" +
+        "<fieldset><legend>Preguntas de repaso</legend>" +
+        "<label><input type='radio' name='repaso' value='con'> Con respuestas</label>" +
+        "<label><input type='radio' name='repaso' value='sin'> Sin respuestas <small>(para practicar)</small></label>" +
+        "<label><input type='radio' name='repaso' value='no'> No incluir</label></fieldset>" +
+        "<fieldset><legend>Incluir</legend>" +
+        "<label><input type='checkbox' name='fig'> Figuras y diagramas</label>" +
+        "<label><input type='checkbox' name='ref'> Referencias <small>(letra chica, dos columnas)</small></label></fieldset>" +
+        "<fieldset><legend>Tamaño de letra</legend>" +
+        "<label><input type='radio' name='tam' value='normal'> Normal</label>" +
+        "<label><input type='radio' name='tam' value='compacto'> Compacto <small>(menos hojas)</small></label></fieldset>" +
+        "<p class='lf-pdf-nota'>Se abrirá la ventana de impresión. Para <strong>descargar</strong>, elige <strong>Guardar como PDF</strong> como destino; para <strong>imprimir</strong>, elige tu impresora. En iPhone: toca Compartir y luego Guardar en Archivos.</p>" +
+        "<div class='lf-pdf-botones'><button value='cancelar'>Cancelar</button><button value='crear'>Crear PDF</button></div></form>";
+      document.body.appendChild(dlg);
+      dlg.addEventListener("close", function () {
+        if (dlg.returnValue !== "crear") return;
+        var f = dlg.querySelector("form");
+        var o = { repaso: f.repaso.value, ref: f.ref.checked, fig: f.fig.checked, tam: f.tam.value };
+        guardar("pdf", o);
+        aplicarOpcionesPdf(o);
+        cargarQr().then(function () {
+          prepararImpresion();
+          setTimeout(function () { window.print(); }, 60);
+        });
+      });
+    }
+    var o = opcionesPdf(), f = dlg.querySelector("form");
+    f.repaso.value = o.repaso; f.tam.value = o.tam; f.ref.checked = !!o.ref; f.fig.checked = !!o.fig;
+    cargarQr();
+    if (dlg.showModal) dlg.showModal(); else { prepararImpresion(); window.print(); }
   }
 
   // Preguntas del día: 5 casos clínicos de especialidades distintas, fijos por fecha

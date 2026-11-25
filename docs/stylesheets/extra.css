@@ -337,15 +337,7 @@
 }
 
 /* Impresión: solo el contenido, en blanco y negro */
-@media print {
-  .md-header, .md-tabs, .md-sidebar, .md-footer, .lf-progreso, .lf-repaso-todas, .md-top, .md-source-file { display: none !important; }
-  .md-main__inner { margin: 0; }
-  .md-content { max-width: none; }
-  .md-typeset { font-size: 10pt; line-height: 1.45; color: #000; }
-  .md-typeset a { color: #000; text-decoration: none; }
-  .md-typeset h2 { break-after: avoid; }
-  .md-typeset table, .md-typeset .admonition, .md-typeset details, .md-typeset figure { break-inside: avoid; }
-}
+/* Impresión y PDF: ver la sección «Versión para imprimir» al final */
 
 /* Índice alfabético */
 .md-typeset .az-letras { font-family: var(--mi-display); font-size: 0.95rem; letter-spacing: 0.02em; line-height: 2; }
@@ -888,3 +880,107 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
 .md-typeset .lf-reporte .lf-btn { text-decoration: none; }
 .md-typeset .lf-reporte-nota { color: var(--mi-tenue); font-size: 0.85em; }
 @media print { .md-typeset .lf-reporte { display: none; } }
+
+/* ===================== Versión para imprimir (botón PDF) ===================== */
+/* Botón y cuadro de opciones (pantalla) */
+.md-typeset .lf-btn .lf-ico-pdf { width: 0.95em; height: 0.95em; flex: none; }
+dialog.lf-pdf { max-width: 26rem; width: calc(100% - 2rem); padding: 0; border: 1px solid var(--mi-linea); border-radius: 0.4rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); box-shadow: 0 0.6rem 2rem rgba(0,0,0,.18); font-size: 0.8rem; }
+dialog.lf-pdf::backdrop { background: rgba(0,0,0,.35); }
+.lf-pdf form { padding: 1.1rem 1.2rem 1rem; }
+.lf-pdf h2 { margin: 0 0 0.2rem; font-family: var(--mi-display); font-size: 1.15rem; font-weight: 700; }
+.lf-pdf .lf-pdf-sub { margin: 0 0 0.9rem; color: var(--mi-tenue); }
+.lf-pdf fieldset { border: 0; border-top: 1px solid var(--mi-linea); margin: 0; padding: 0.6rem 0 0.7rem; }
+.lf-pdf legend { padding: 0 0.4rem 0 0; font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--mi-tenue); }
+.lf-pdf label { display: flex; align-items: baseline; gap: 0.5rem; padding: 0.22rem 0; cursor: pointer; line-height: 1.35; }
+.lf-pdf label small { color: var(--mi-tenue); }
+.lf-pdf input { accent-color: var(--md-default-fg-color); margin: 0; flex: none; transform: translateY(0.1em); }
+.lf-pdf .lf-pdf-nota { margin: 0.3rem 0 0.9rem; padding: 0.55rem 0.7rem; background: var(--mi-fondo-suave); border-left: 3px solid var(--mi-linea); color: var(--mi-tenue); font-size: 0.72rem; line-height: 1.45; }
+.lf-pdf .lf-pdf-botones { display: flex; justify-content: flex-end; gap: 0.5rem; }
+.lf-pdf button { font: inherit; font-size: 0.78rem; padding: 0.5em 1.1em; border-radius: 1.2em; border: 1px solid var(--mi-linea); background: transparent; color: var(--md-default-fg-color); cursor: pointer; }
+.lf-pdf button[value="crear"] { background: var(--md-default-fg-color); border-color: var(--md-default-fg-color); color: var(--md-default-bg-color); font-weight: 600; }
+.lf-imp-cab, .lf-imp-pie { display: none; }
+
+@media print {
+  @page { size: letter; margin: 15mm 14mm 17mm; }
+  html, body { background: #fff !important; }
+  /* Colores claros siempre, aunque el sitio esté en modo oscuro */
+  :root, [data-md-color-scheme] { --md-default-bg-color: #fff; --md-default-fg-color: #1b1b1b; --md-typeset-color: #1b1b1b; --md-typeset-a-color: #1b1b1b; --mi-linea: #c8c8c2; --mi-tenue: #555; --mi-fondo-suave: #f6f6f3; }
+  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-top, .md-source-file, .md-content__button, .md-tags, .lf-progreso, .lf-repaso-todas, .lf-estudio, .lf-reporte, .headerlink, .lf-herr, .md-dialog, dialog.lf-pdf, .md-search { display: none !important; }
+  .md-main__inner, .md-content__inner { margin: 0 !important; padding: 0 !important; }
+  .md-content { max-width: none; }
+  .md-typeset { font-size: 9.6pt; line-height: 1.4; color: #1b1b1b; orphans: 3; widows: 3; }
+  .md-typeset a { color: inherit; text-decoration: none; }
+  .md-typeset p, .md-typeset ul, .md-typeset ol { margin: 0 0 0.45em; }
+  .md-typeset li { margin-bottom: 0.15em; }
+  .md-typeset li > ul, .md-typeset li > ol { margin-top: 0.15em; }
+
+  /* Encabezado de la hoja */
+  .lf-imp-cab { display: flex; align-items: flex-start; gap: 4mm; border-bottom: 1.2pt solid #1b1b1b; padding-bottom: 2.5mm; margin-bottom: 4mm; }
+  .lf-imp-cab .lf-imp-marca { flex: 1; min-width: 0; }
+  .lf-imp-cab .lf-imp-sitio { font-family: var(--mi-display); font-weight: 700; font-size: 11pt; letter-spacing: 0.02em; }
+  .lf-imp-cab .lf-imp-area { font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.08em; color: #555; margin-top: 0.6mm; }
+  .lf-imp-cab .lf-imp-fechas { font-size: 7.5pt; color: #555; margin-top: 1.2mm; }
+  .lf-imp-cab .lf-imp-qr { display: flex; align-items: center; gap: 2.5mm; text-align: right; font-size: 6.8pt; line-height: 1.3; color: #555; }
+  .lf-imp-cab .lf-imp-qr svg, .lf-imp-cab .lf-imp-qr img { width: 17mm; height: 17mm; flex: none; }
+  .lf-imp-cab .lf-imp-qr strong { display: block; color: #1b1b1b; font-size: 7.2pt; }
+
+  /* Títulos */
+  .md-typeset h1 { font-size: 19pt; line-height: 1.15; margin: 0 0 3mm; padding: 0; border: 0; }
+  .md-typeset h2 { font-size: 12.5pt; margin: 5mm 0 2mm; padding: 1.2mm 0 0; border-top: 0.6pt solid #1b1b1b; break-after: avoid; }
+  .md-typeset h3 { font-size: 10.5pt; margin: 3.5mm 0 1.5mm; break-after: avoid; }
+  .md-typeset h4 { font-size: 9.6pt; margin: 3mm 0 1mm; break-after: avoid; }
+
+  /* Ficha: grilla compacta en un recuadro */
+  .md-typeset .ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 6mm; border: 0.6pt solid #c8c8c2; border-left: 0; border-right: 0; padding: 2mm 0; margin: 0 0 4mm; break-inside: avoid; }
+  .md-typeset .ficha p { font-size: 8.4pt; line-height: 1.35; }
+  .md-typeset .ficha p > strong:first-child { font-size: 6.8pt; }
+
+  /* Recuadros: sin fondo (ahorra tinta), con su línea de color y título que no queda solo al final de la hoja */
+  .md-typeset .admonition, .md-typeset details { background: none !important; box-shadow: none !important; border-width: 0 0 0 2.2pt !important; border-radius: 0; padding: 0.4mm 0 0.4mm 3.2mm !important; margin: 2.5mm 0 3mm; font-size: 9.2pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .md-typeset .admonition-title, .md-typeset summary { background: none !important; margin: 0 0 1mm !important; padding: 0 !important; font-size: 10pt !important; line-height: 1.3 !important; break-after: avoid; }
+  .md-typeset details.repaso > summary { font-size: 9.6pt !important; }
+  .md-typeset .admonition-title::before, .md-typeset summary::before, .md-typeset summary::after { display: none !important; }
+  .md-typeset .admonition > :last-child, .md-typeset details > :last-child { margin-bottom: 0; }
+
+  /* Tablas: encabezado repetido, filas que no se cortan */
+  .md-typeset table:not([class]) { font-size: 8.4pt; display: table; width: 100%; box-shadow: none; border: 0.6pt solid #c8c8c2; }
+  .md-typeset table:not([class]) th { background: #f1f1ed !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 1.2mm 1.6mm; }
+  .md-typeset table:not([class]) td { padding: 1.1mm 1.6mm; border-top: 0.4pt solid #c8c8c2; }
+  .md-typeset thead { display: table-header-group; }
+  .md-typeset tr, .md-typeset img, .md-typeset svg { break-inside: avoid; }
+  .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table { overflow: visible !important; margin: 0; }
+
+  /* Figuras y diagramas: tamaño contenido y sin cortar */
+  .md-typeset figure, .md-typeset .mermaid, .md-typeset pre.mermaid { break-inside: avoid; margin: 2.5mm auto 3mm; }
+  .md-typeset figure img, .md-typeset p > img { max-height: 80mm; width: auto; max-width: 100%; }
+  .md-typeset .mermaid svg { max-height: 95mm; }
+  .md-typeset figcaption { font-size: 7.4pt; max-width: none; margin-top: 1mm; }
+
+  /* Preguntas de repaso: abiertas, pregunta en negrita y respuesta con sangría */
+  .md-typeset details.repaso { border-left-width: 0 !important; padding-left: 0 !important; margin: 0 0 2.6mm; break-inside: avoid; }
+  .md-typeset details.repaso > summary { font-weight: 600; }
+  .md-typeset details.repaso > :not(summary) { padding-left: 3.2mm; border-left: 1pt solid #c8c8c2; }
+
+  /* Referencias en letra chica y dos columnas */
+  .md-typeset h2#referencias + ol, .md-typeset h2#referencias ~ ol { font-size: 7.2pt; line-height: 1.3; column-count: 2; column-gap: 6mm; }
+  .md-typeset h2#referencias ~ ol li { break-inside: avoid; }
+
+  /* Procedimientos: el formulario del generador no sirve en papel; sí la plantilla ya armada */
+  .md-typeset .calc, .md-typeset .gen-titulo { display: none !important; }
+
+  /* Pie final */
+  .lf-imp-pie { display: block; margin-top: 6mm; padding-top: 2mm; border-top: 0.6pt solid #c8c8c2; font-size: 7.2pt; line-height: 1.4; color: #555; break-inside: avoid; }
+
+  /* Opciones del cuadro "Descargar PDF" */
+  .lf-imp-compacto .md-typeset { font-size: 8.6pt; line-height: 1.32; }
+  .lf-imp-compacto .md-typeset .admonition, .lf-imp-compacto .md-typeset details { font-size: 8.4pt; }
+  .lf-imp-compacto .md-typeset .admonition-title, .lf-imp-compacto .md-typeset summary { font-size: 9pt !important; }
+  .lf-imp-compacto .md-typeset details.repaso > summary { font-size: 8.6pt !important; }
+  .lf-imp-compacto .md-typeset h2 { margin-top: 4mm; }
+  .lf-imp-compacto .md-typeset figure img { max-height: 60mm; }
+  .lf-imp-compacto .md-typeset .mermaid svg { max-height: 70mm; }
+  .lf-imp-sinresp .md-typeset details.repaso > :not(summary) { display: none !important; }
+  .lf-imp-sinrepaso .md-typeset h2#preguntas-de-repaso, .lf-imp-sinrepaso .md-typeset details.repaso { display: none !important; }
+  .lf-imp-sinref .md-typeset h2#referencias, .lf-imp-sinref .md-typeset h2#referencias ~ ol { display: none !important; }
+  .lf-imp-sinfig .md-typeset figure, .lf-imp-sinfig .md-typeset .mermaid, .lf-imp-sinfig .md-typeset p > img { display: none !important; }
+}
