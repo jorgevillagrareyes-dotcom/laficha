@@ -306,13 +306,9 @@
     var corta = url.replace(/^https?:\/\//, "").replace(/\.html$/, "");
     cab.innerHTML = "<div class='lf-imp-marca'><div class='lf-imp-sitio'>La Ficha</div>" +
       (area ? "<div class='lf-imp-area'>" + area.replace(/</g, "&lt;") + "</div>" : "") +
-      "<div class='lf-imp-fechas'>" + (revisado ? "Revisado: " + revisado + " · " : "") + "Impreso el " + hoyTxt + "</div></div>" +
+      "<div class='lf-imp-fechas'>" + (revisado ? "Revisado: " + revisado + " · " : "") + "Impreso el " + hoyTxt + "</div>" +
+      "<div class='lf-imp-autor'>Jorge Villagra Reyes, estudiante de medicina, Universidad de Valparaíso · con apoyo de IA a partir de guías clínicas · verificar siempre dosis y criterios en la guía original · CC BY-NC-SA 4.0</div></div>" +
       "<div class='lf-imp-qr'><span><strong>Versión actualizada</strong>" + (qr ? "Escanea el código" : corta.replace(/</g, "&lt;")) + "</span>" + qr + "</div>";
-    var pie = art.querySelector(".lf-imp-pie");
-    if (!pie) { pie = document.createElement("div"); pie.className = "lf-imp-pie"; art.appendChild(pie); }
-    pie.innerHTML = "<strong>La Ficha</strong> · Resumen elaborado por Jorge Villagra Reyes, estudiante de medicina de la Universidad de Valparaíso, con apoyo de IA a partir de guías clínicas. " +
-      "Material de estudio: verificar siempre las dosis y los criterios en la guía original. " +
-      "Licencia CC BY-NC-SA 4.0. Versión en línea: " + url.replace(/</g, "&lt;");
     var est = document.getElementById("lf-imp-pagina");
     if (!est) { est = document.createElement("style"); est.id = "lf-imp-pagina"; document.head.appendChild(est); }
     var t = ("La Ficha · " + titulo).replace(/\\/g, "").replace(/"/g, "'");

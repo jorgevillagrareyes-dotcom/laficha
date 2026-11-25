@@ -884,7 +884,7 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
 /* ===================== Versión para imprimir (botón PDF) ===================== */
 /* Botón y cuadro de opciones (pantalla) */
 .md-typeset .lf-btn .lf-ico-pdf { width: 0.95em; height: 0.95em; flex: none; }
-.lf-imp-cab, .lf-imp-pie { display: none; }
+.lf-imp-cab { display: none; }
 
 @media print {
   @page { size: letter; margin: 15mm 14mm 17mm; }
@@ -906,6 +906,7 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
   .lf-imp-cab .lf-imp-sitio { font-family: var(--mi-display); font-weight: 700; font-size: 11pt; letter-spacing: 0.02em; }
   .lf-imp-cab .lf-imp-area { font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.08em; color: #555; margin-top: 0.6mm; }
   .lf-imp-cab .lf-imp-fechas { font-size: 7.5pt; color: #555; margin-top: 1.2mm; }
+  .lf-imp-cab .lf-imp-autor { font-size: 6.6pt; color: #666; margin-top: 0.8mm; line-height: 1.3; }
   .lf-imp-cab .lf-imp-qr { display: flex; align-items: center; gap: 2.5mm; text-align: right; font-size: 6.8pt; line-height: 1.3; color: #555; }
   .lf-imp-cab .lf-imp-qr svg, .lf-imp-cab .lf-imp-qr img { width: 17mm; height: 17mm; flex: none; }
   .lf-imp-cab .lf-imp-qr strong { display: block; color: #1b1b1b; font-size: 7.2pt; }
@@ -940,7 +941,7 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
   /* Recuadros y tablas largas se pueden dividir entre hojas (el tema los mantiene enteros y deja hojas a medio llenar);
      lo que no se corta son las filas, las figuras y las preguntas de repaso */
   .md-typeset .admonition, .md-typeset details:not(.repaso), .md-typeset table, .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table, .md-typeset ul, .md-typeset ol, .md-typeset blockquote { break-inside: auto !important; }
-  .md-typeset li { break-inside: avoid; }
+  .md-typeset li { break-inside: auto; }
 
   /* Figuras y diagramas: tamaño contenido y sin cortar */
   .md-typeset figure, .md-typeset .mermaid, .md-typeset pre.mermaid { break-inside: avoid; margin: 2mm auto 2.5mm; }
@@ -954,12 +955,11 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
   .md-typeset details.repaso > :not(summary) { padding-left: 3.2mm; border-left: 1pt solid #c8c8c2; }
 
   /* Referencias en letra chica y dos columnas */
-  .md-typeset h2#referencias + ol, .md-typeset h2#referencias ~ ol { font-size: 7.2pt; line-height: 1.3; column-count: 2; column-gap: 6mm; }
+  .md-typeset h2#referencias + ol, .md-typeset h2#referencias ~ ol { font-size: 7pt; line-height: 1.22; column-count: 2; column-gap: 6mm; }
+  .md-typeset h2#referencias ~ ol li { margin-bottom: 0.6mm; }
   .md-typeset h2#referencias ~ ol li { break-inside: avoid; }
 
   /* Procedimientos: el formulario del generador no sirve en papel; sí la plantilla ya armada */
   .md-typeset .calc, .md-typeset .gen-titulo { display: none !important; }
 
-  /* Pie final */
-  .lf-imp-pie { display: block; margin-top: 6mm; padding-top: 2mm; border-top: 0.6pt solid #c8c8c2; font-size: 7.2pt; line-height: 1.4; color: #555; break-inside: avoid; }
 }
