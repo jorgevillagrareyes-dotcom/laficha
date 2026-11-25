@@ -912,7 +912,7 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
 
   /* Títulos */
   .md-typeset h1 { font-size: 19pt; line-height: 1.15; margin: 0 0 3mm; padding: 0; border: 0; }
-  .md-typeset h2 { font-size: 12.5pt; margin: 5mm 0 2mm; padding: 1.2mm 0 0; border-top: 0.6pt solid #1b1b1b; break-after: avoid; }
+  .md-typeset h2 { font-size: 12.5pt; margin: 4mm 0 1.6mm; padding: 1.2mm 0 0; border-top: 0.6pt solid #1b1b1b; break-after: avoid; }
   .md-typeset h3 { font-size: 10.5pt; margin: 3.5mm 0 1.5mm; break-after: avoid; }
   .md-typeset h4 { font-size: 9.6pt; margin: 3mm 0 1mm; break-after: avoid; }
 
@@ -937,9 +937,9 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
   .md-typeset .md-typeset__scrollwrap, .md-typeset .md-typeset__table { overflow: visible !important; margin: 0; }
 
   /* Figuras y diagramas: tamaño contenido y sin cortar */
-  .md-typeset figure, .md-typeset .mermaid, .md-typeset pre.mermaid { break-inside: avoid; margin: 2.5mm auto 3mm; }
-  .md-typeset figure img, .md-typeset p > img { max-height: 80mm; width: auto; max-width: 100%; }
-  .md-typeset .mermaid svg { max-height: 95mm; }
+  .md-typeset figure, .md-typeset .mermaid, .md-typeset pre.mermaid { break-inside: avoid; margin: 2mm auto 2.5mm; }
+  .md-typeset figure img, .md-typeset p > img { max-height: 62mm; width: auto; max-width: 85%; }
+  .md-typeset .mermaid svg { max-height: 68mm; }
   .md-typeset figcaption { font-size: 7.4pt; max-width: none; margin-top: 1mm; }
 
   /* Preguntas de repaso: abiertas, pregunta en negrita y respuesta con sangría */

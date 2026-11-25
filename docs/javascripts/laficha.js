@@ -319,11 +319,23 @@
     if (t.length > 90) t = t.slice(0, 88) + "…";
     est.textContent = '@page { @bottom-left { content: "' + t + '"; font: 7pt "Source Sans 3", sans-serif; color: #666; } ' +
       '@bottom-right { content: "Página " counter(page) " de " counter(pages); font: 7pt "Source Sans 3", sans-serif; color: #666; } }';
+    // Diagramas ya dibujados (shadow DOM): el CSS de la página no los alcanza; se limita su alto aquí
+    document.querySelectorAll(".md-typeset .mermaid").forEach(function (m) {
+      var svg = (m.shadowRoot || m).querySelector("svg");
+      if (svg && !svg.hasAttribute("data-lf-alto")) {
+        svg.setAttribute("data-lf-alto", svg.style.maxHeight || "");
+        svg.style.maxHeight = "68mm";
+      }
+    });
     // En modo oscuro, imprimir en claro
     var esq = document.body.getAttribute("data-md-color-scheme");
     if (esq && esq !== "default") { document.body.setAttribute("data-lf-esquema", esq); document.body.setAttribute("data-md-color-scheme", "default"); }
   }
   function terminarImpresion() {
+    document.querySelectorAll(".md-typeset .mermaid").forEach(function (m) {
+      var svg = (m.shadowRoot || m).querySelector("svg");
+      if (svg && svg.hasAttribute("data-lf-alto")) { svg.style.maxHeight = svg.getAttribute("data-lf-alto"); svg.removeAttribute("data-lf-alto"); }
+    });
     var esq = document.body.getAttribute("data-lf-esquema");
     if (esq) { document.body.setAttribute("data-md-color-scheme", esq); document.body.removeAttribute("data-lf-esquema"); }
   }
