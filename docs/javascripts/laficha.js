@@ -54,7 +54,6 @@
   function impresion() {
     var abiertas = [];
     window.addEventListener("beforeprint", function () {
-      aplicarOpcionesPdf(opcionesPdf());
       prepararImpresion();
       abiertas = [];
       document.querySelectorAll("details").forEach(function (d) {
@@ -259,17 +258,7 @@
 
   // Versión para imprimir o guardar en PDF (botón "PDF" de la barra de estudio).
   // Usa la ventana de impresión del navegador (texto nítido y seleccionable, sin servidor);
-  // el diseño de papel está en extra.css (@media print). Opciones guardadas en este navegador.
-  var PDF_DEF = { repaso: "con", ref: true, fig: true, tam: "normal" };
-  function opcionesPdf() { var o = leer("pdf", {}); for (var k in PDF_DEF) if (!(k in o)) o[k] = PDF_DEF[k]; return o; }
-  function aplicarOpcionesPdf(o) {
-    var c = document.documentElement.classList;
-    c.toggle("lf-imp-sinresp", o.repaso === "sin");
-    c.toggle("lf-imp-sinrepaso", o.repaso === "no");
-    c.toggle("lf-imp-sinref", !o.ref);
-    c.toggle("lf-imp-sinfig", !o.fig);
-    c.toggle("lf-imp-compacto", o.tam === "compacto");
-  }
+  // el diseño de papel está en extra.css (@media print). Sin opciones: siempre la ficha completa.
   var qrCargado = null;
   function cargarQr() {
     if (window.qrcode) return Promise.resolve();
@@ -339,42 +328,10 @@
     if (esq) { document.body.setAttribute("data-md-color-scheme", esq); document.body.removeAttribute("data-lf-esquema"); }
   }
   function abrirPdf() {
-    var dlg = document.querySelector("dialog.lf-pdf");
-    if (!dlg) {
-      dlg = document.createElement("dialog");
-      dlg.className = "lf-pdf";
-      dlg.innerHTML = "<form method='dialog'>" +
-        "<h2>Descargar o imprimir</h2>" +
-        "<p class='lf-pdf-sub'>Una versión de esta ficha pensada para papel: con encabezado, código QR a la versión en línea y número de página.</p>" +
-        "<fieldset><legend>Preguntas de repaso</legend>" +
-        "<label><input type='radio' name='repaso' value='con'> Con respuestas</label>" +
-        "<label><input type='radio' name='repaso' value='sin'> Sin respuestas <small>(para practicar)</small></label>" +
-        "<label><input type='radio' name='repaso' value='no'> No incluir</label></fieldset>" +
-        "<fieldset><legend>Incluir</legend>" +
-        "<label><input type='checkbox' name='fig'> Figuras y diagramas</label>" +
-        "<label><input type='checkbox' name='ref'> Referencias <small>(letra chica, dos columnas)</small></label></fieldset>" +
-        "<fieldset><legend>Tamaño de letra</legend>" +
-        "<label><input type='radio' name='tam' value='normal'> Normal</label>" +
-        "<label><input type='radio' name='tam' value='compacto'> Compacto <small>(menos hojas)</small></label></fieldset>" +
-        "<p class='lf-pdf-nota'>Se abrirá la ventana de impresión. Para <strong>descargar</strong>, elige <strong>Guardar como PDF</strong> como destino; para <strong>imprimir</strong>, elige tu impresora. En iPhone: toca Compartir y luego Guardar en Archivos.</p>" +
-        "<div class='lf-pdf-botones'><button value='cancelar'>Cancelar</button><button value='crear'>Crear PDF</button></div></form>";
-      document.body.appendChild(dlg);
-      dlg.addEventListener("close", function () {
-        if (dlg.returnValue !== "crear") return;
-        var f = dlg.querySelector("form");
-        var o = { repaso: f.repaso.value, ref: f.ref.checked, fig: f.fig.checked, tam: f.tam.value };
-        guardar("pdf", o);
-        aplicarOpcionesPdf(o);
-        cargarQr().then(function () {
-          prepararImpresion();
-          setTimeout(function () { window.print(); }, 60);
-        });
-      });
-    }
-    var o = opcionesPdf(), f = dlg.querySelector("form");
-    f.repaso.value = o.repaso; f.tam.value = o.tam; f.ref.checked = !!o.ref; f.fig.checked = !!o.fig;
-    cargarQr();
-    if (dlg.showModal) dlg.showModal(); else { prepararImpresion(); window.print(); }
+    cargarQr().then(function () {
+      prepararImpresion();
+      setTimeout(function () { window.print(); }, 60);
+    });
   }
 
   // Preguntas del día: 5 casos clínicos de especialidades distintas, fijos por fecha

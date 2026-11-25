@@ -884,20 +884,6 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
 /* ===================== Versión para imprimir (botón PDF) ===================== */
 /* Botón y cuadro de opciones (pantalla) */
 .md-typeset .lf-btn .lf-ico-pdf { width: 0.95em; height: 0.95em; flex: none; }
-dialog.lf-pdf { max-width: 26rem; width: calc(100% - 2rem); padding: 0; border: 1px solid var(--mi-linea); border-radius: 0.4rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); box-shadow: 0 0.6rem 2rem rgba(0,0,0,.18); font-size: 0.8rem; }
-dialog.lf-pdf::backdrop { background: rgba(0,0,0,.35); }
-.lf-pdf form { padding: 1.1rem 1.2rem 1rem; }
-.lf-pdf h2 { margin: 0 0 0.2rem; font-family: var(--mi-display); font-size: 1.15rem; font-weight: 700; }
-.lf-pdf .lf-pdf-sub { margin: 0 0 0.9rem; color: var(--mi-tenue); }
-.lf-pdf fieldset { border: 0; border-top: 1px solid var(--mi-linea); margin: 0; padding: 0.6rem 0 0.7rem; }
-.lf-pdf legend { padding: 0 0.4rem 0 0; font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--mi-tenue); }
-.lf-pdf label { display: flex; align-items: baseline; gap: 0.5rem; padding: 0.22rem 0; cursor: pointer; line-height: 1.35; }
-.lf-pdf label small { color: var(--mi-tenue); }
-.lf-pdf input { accent-color: var(--md-default-fg-color); margin: 0; flex: none; transform: translateY(0.1em); }
-.lf-pdf .lf-pdf-nota { margin: 0.3rem 0 0.9rem; padding: 0.55rem 0.7rem; background: var(--mi-fondo-suave); border-left: 3px solid var(--mi-linea); color: var(--mi-tenue); font-size: 0.72rem; line-height: 1.45; }
-.lf-pdf .lf-pdf-botones { display: flex; justify-content: flex-end; gap: 0.5rem; }
-.lf-pdf button { font: inherit; font-size: 0.78rem; padding: 0.5em 1.1em; border-radius: 1.2em; border: 1px solid var(--mi-linea); background: transparent; color: var(--md-default-fg-color); cursor: pointer; }
-.lf-pdf button[value="crear"] { background: var(--md-default-fg-color); border-color: var(--md-default-fg-color); color: var(--md-default-bg-color); font-weight: 600; }
 .lf-imp-cab, .lf-imp-pie { display: none; }
 
 @media print {
@@ -905,7 +891,7 @@ dialog.lf-pdf::backdrop { background: rgba(0,0,0,.35); }
   html, body { background: #fff !important; }
   /* Colores claros siempre, aunque el sitio esté en modo oscuro */
   :root, [data-md-color-scheme] { --md-default-bg-color: #fff; --md-default-fg-color: #1b1b1b; --md-typeset-color: #1b1b1b; --md-typeset-a-color: #1b1b1b; --mi-linea: #c8c8c2; --mi-tenue: #555; --mi-fondo-suave: #f6f6f3; }
-  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-top, .md-source-file, .md-content__button, .md-tags, .lf-progreso, .lf-repaso-todas, .lf-estudio, .lf-reporte, .headerlink, .lf-herr, .md-dialog, dialog.lf-pdf, .md-search { display: none !important; }
+  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-top, .md-source-file, .md-content__button, .md-tags, .lf-progreso, .lf-repaso-todas, .lf-estudio, .lf-reporte, .headerlink, .lf-herr, .md-dialog, .md-search { display: none !important; }
   .md-main__inner, .md-content__inner { margin: 0 !important; padding: 0 !important; }
   .md-content { max-width: none; }
   .md-typeset { font-size: 9.6pt; line-height: 1.4; color: #1b1b1b; orphans: 3; widows: 3; }
@@ -970,17 +956,4 @@ dialog.lf-pdf::backdrop { background: rgba(0,0,0,.35); }
 
   /* Pie final */
   .lf-imp-pie { display: block; margin-top: 6mm; padding-top: 2mm; border-top: 0.6pt solid #c8c8c2; font-size: 7.2pt; line-height: 1.4; color: #555; break-inside: avoid; }
-
-  /* Opciones del cuadro "Descargar PDF" */
-  .lf-imp-compacto .md-typeset { font-size: 8.6pt; line-height: 1.32; }
-  .lf-imp-compacto .md-typeset .admonition, .lf-imp-compacto .md-typeset details { font-size: 8.4pt; }
-  .lf-imp-compacto .md-typeset .admonition-title, .lf-imp-compacto .md-typeset summary { font-size: 9pt !important; }
-  .lf-imp-compacto .md-typeset details.repaso > summary { font-size: 8.6pt !important; }
-  .lf-imp-compacto .md-typeset h2 { margin-top: 4mm; }
-  .lf-imp-compacto .md-typeset figure img { max-height: 60mm; }
-  .lf-imp-compacto .md-typeset .mermaid svg { max-height: 70mm; }
-  .lf-imp-sinresp .md-typeset details.repaso > :not(summary) { display: none !important; }
-  .lf-imp-sinrepaso .md-typeset h2#preguntas-de-repaso, .lf-imp-sinrepaso .md-typeset details.repaso { display: none !important; }
-  .lf-imp-sinref .md-typeset h2#referencias, .lf-imp-sinref .md-typeset h2#referencias ~ ol { display: none !important; }
-  .lf-imp-sinfig .md-typeset figure, .lf-imp-sinfig .md-typeset .mermaid, .lf-imp-sinfig .md-typeset p > img { display: none !important; }
 }
