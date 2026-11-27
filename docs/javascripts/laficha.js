@@ -313,8 +313,8 @@
     if (!est) { est = document.createElement("style"); est.id = "lf-imp-pagina"; document.head.appendChild(est); }
     var t = ("La Ficha · " + titulo).replace(/\\/g, "").replace(/"/g, "'");
     if (t.length > 90) t = t.slice(0, 88) + "…";
-    est.textContent = '@page { @bottom-left { content: "' + t + '"; font: 7pt "Source Sans 3", sans-serif; color: #666; } ' +
-      '@bottom-right { content: "Página " counter(page) " de " counter(pages); font: 7pt "Source Sans 3", sans-serif; color: #666; } }';
+    est.textContent = '@page { @bottom-left { content: "' + t + '"; font: 7pt "LF Imp Sans", sans-serif; color: #666; } ' +
+      '@bottom-right { content: "Página " counter(page) " de " counter(pages); font: 7pt "LF Imp Sans", sans-serif; color: #666; } }';
     // Diagramas ya dibujados (shadow DOM): el CSS de la página no los alcanza; se limita su alto aquí
     document.querySelectorAll(".md-typeset .mermaid").forEach(function (m) {
       var svg = (m.shadowRoot || m).querySelector("svg");

@@ -882,12 +882,21 @@ html .md-footer-meta.md-typeset a:hover { color: var(--md-default-fg-color); }
 @media print { .md-typeset .lf-reporte { display: none; } }
 
 /* ===================== Versión para imprimir (botón PDF) ===================== */
+/* Fuentes fijas (sin ejes variables) solo para imprimir: Chrome incrusta las variables como muchas copias de glifos y el PDF pesa varias veces más */
+@font-face { font-family: "LF Imp Sans"; font-weight: 400; src: url("../assets/fuentes/impresion/source-sans-3-400.woff2") format("woff2"); }
+@font-face { font-family: "LF Imp Sans"; font-weight: 600; src: url("../assets/fuentes/impresion/source-sans-3-600.woff2") format("woff2"); }
+@font-face { font-family: "LF Imp Sans"; font-weight: 700 900; src: url("../assets/fuentes/impresion/source-sans-3-700.woff2") format("woff2"); }
+@font-face { font-family: "LF Imp Serif"; font-weight: 400 600; src: url("../assets/fuentes/impresion/source-serif-4-600.woff2") format("woff2"); }
+@font-face { font-family: "LF Imp Serif"; font-weight: 700 900; src: url("../assets/fuentes/impresion/source-serif-4-700.woff2") format("woff2"); }
 /* Botón y cuadro de opciones (pantalla) */
 .md-typeset .lf-btn .lf-ico-pdf { width: 0.95em; height: 0.95em; flex: none; }
 .lf-imp-cab { display: none; }
 
 @media print {
   @page { size: letter; margin: 15mm 14mm 17mm; }
+  :root, [data-md-color-scheme] { --md-text-font: "LF Imp Sans"; --mi-display: "LF Imp Serif", Georgia, serif; }
+  body, .md-typeset { font-family: "LF Imp Sans", "Source Sans 3", sans-serif !important; }
+  .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset h4, .lf-imp-cab .lf-imp-sitio { font-family: "LF Imp Serif", "Source Serif 4", Georgia, serif !important; }
   html, body { background: #fff !important; }
   /* Colores claros siempre, aunque el sitio esté en modo oscuro */
   :root, [data-md-color-scheme] { --md-default-bg-color: #fff; --md-default-fg-color: #1b1b1b; --md-typeset-color: #1b1b1b; --md-typeset-a-color: #1b1b1b; --mi-linea: #c8c8c2; --mi-tenue: #555; --mi-fondo-suave: #f6f6f3; }
