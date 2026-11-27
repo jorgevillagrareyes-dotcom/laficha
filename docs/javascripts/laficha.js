@@ -127,6 +127,14 @@
   function aplicarEscala() {
     document.documentElement.style.setProperty("--lf-escala", leer("escala", 1));
   }
+  // En iPhone/iPad con el sitio instalado en la pantalla de inicio no existe la ventana de impresión:
+  // ahí no se muestra el botón PDF (en Safari, Android y computador sí funciona).
+  function puedeImprimir() {
+    if (typeof window.print !== "function") return false;
+    var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var app = window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+    return !(ios && app);
+  }
   function barraEstudio() {
     var h1 = document.querySelector(".md-content .md-typeset h1");
     var ficha = document.querySelector(".md-typeset .ficha");
@@ -141,9 +149,9 @@
       '<span class="lf-sep"></span>' +
       '<button type="button" class="lf-btn lf-letra" data-paso="-0.1" title="Letra más pequeña">A−</button>' +
       '<button type="button" class="lf-btn lf-letra" data-paso="0.1" title="Letra más grande">A+</button>' +
-      '<span class="lf-sep"></span>' +
+      (puedeImprimir() ? '<span class="lf-sep"></span>' +
       '<button type="button" class="lf-btn" data-pdf title="Descargar en PDF o imprimir">' +
-      '<svg class="lf-ico-pdf" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>PDF</button>';
+      '<svg class="lf-ico-pdf" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>PDF</button>' : '');
     h1.parentNode.insertBefore(barra, h1.nextSibling);
     function pintar() {
       barra.querySelectorAll("[data-lista]").forEach(function (b) {
@@ -335,8 +343,15 @@
     var esq = document.body.getAttribute("data-lf-esquema");
     if (esq) { document.body.setAttribute("data-md-color-scheme", esq); document.body.removeAttribute("data-lf-esquema"); }
   }
+  function fuentesImpresion() {
+    if (!document.fonts || !document.fonts.load) return Promise.resolve();
+    return Promise.all(['400 10px "LF Imp Sans"', '600 10px "LF Imp Sans"', '700 10px "LF Imp Sans"',
+      '600 10px "LF Imp Serif"', '700 10px "LF Imp Serif"'].map(function (f) {
+      return document.fonts.load(f).catch(function () {});
+    }));
+  }
   function abrirPdf() {
-    cargarQr().then(function () {
+    Promise.all([cargarQr(), fuentesImpresion()]).then(function () {
       prepararImpresion();
       setTimeout(function () { window.print(); }, 60);
     });
