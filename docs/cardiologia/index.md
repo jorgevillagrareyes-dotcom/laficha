@@ -22,6 +22,8 @@ Temario según el perfil EUNACOM v3 (2026). Cada situación indica el nivel exig
 - :material-check-circle:{ .ok title="Resumen disponible" } [Miocardiopatías](miocardiopatias.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Paro cardiorrespiratorio y arritmias con compromiso hemodinámico](paro-cardiorrespiratorio-y-arritmias.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Pericarditis aguda, derrame pericárdico y taponamiento cardíaco](pericarditis-y-taponamiento.md)
+- :material-check-circle:{ .ok title="Resumen disponible" } [Shock: enfoque general, cardiogénico, hipovolémico y obstructivo](shock.md)
+- :material-check-circle:{ .ok title="Resumen disponible" } [Síncope en el adulto](sincope.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Síndrome aórtico agudo: disección aórtica, hematoma intramural y úlcera penetrante](sindrome-aortico-agudo.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Síndrome coronario agudo](sindrome-coronario-agudo.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Valvulopatías, paciente con soplo y fiebre reumática](valvulopatias-y-soplos.md)
@@ -65,7 +67,7 @@ Temario según el perfil EUNACOM v3 (2026). Cada situación indica el nivel exig
 | 1.01.2.004 | Infarto agudo al miocardio | Específico | Inicial | Completo | :material-check-circle:{ .ok title="Resumen disponible" } [Síndrome coronario agudo](sindrome-coronario-agudo.md) |
 | 1.01.2.005 | Insuficiencia cardíaca aguda | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Insuficiencia cardíaca](insuficiencia-cardiaca.md) |
 | 1.01.2.006 | Paro cardiorrespiratorio | Específico | Completo | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Paro cardiorrespiratorio y arritmias con compromiso hemodinámico](paro-cardiorrespiratorio-y-arritmias.md) |
-| 1.01.2.007 | Shock | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Sepsis y shock séptico](../infectologia/sepsis-y-shock-septico.md) |
+| 1.01.2.007 | Shock | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Sepsis y shock séptico](../infectologia/sepsis-y-shock-septico.md) · [Shock: enfoque general, cardiogénico, hipovolémico y obstructivo](shock.md) |
 | 1.01.2.008 | Taponamiento pericárdico | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Pericarditis aguda, derrame pericárdico y taponamiento cardíaco](pericarditis-y-taponamiento.md) |
 | 1.01.2.009 | Taqui y bradiarritmia con compromiso hemodinámico | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Paro cardiorrespiratorio y arritmias con compromiso hemodinámico](paro-cardiorrespiratorio-y-arritmias.md) |
 

@@ -22,7 +22,7 @@ hide:
 | 4.01.2.027 | Trauma | Sospecha | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Trauma, politraumatizado y manejo en catástrofes](trauma-y-politraumatizado.md) |
 | 4.01.2.029 | Septicemia | Sospecha | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Sepsis y shock séptico](../../infectologia/sepsis-y-shock-septico.md) |
 | 4.01.2.030 | Paro cardiorespiratorio | Específico | Completo | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Paro cardiorrespiratorio y arritmias con compromiso hemodinámico](../../cardiologia/paro-cardiorrespiratorio-y-arritmias.md) |
-| 4.01.2.031 | Shock | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Sepsis y shock séptico](../../infectologia/sepsis-y-shock-septico.md) |
+| 4.01.2.031 | Shock | Específico | Inicial | Derivar | :material-check-circle:{ .ok title="Resumen disponible" } [Sepsis y shock séptico](../../infectologia/sepsis-y-shock-septico.md) · [Shock: enfoque general, cardiogénico, hipovolémico y obstructivo](../../cardiologia/shock.md) |
 
 ## Conocimientos generales
 

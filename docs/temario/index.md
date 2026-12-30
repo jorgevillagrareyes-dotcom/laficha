@@ -9,7 +9,7 @@ Todas las especialidades del perfil EUNACOM v3, con sus resúmenes y el avance d
 
 <div class="indice" markdown>
 
-1.  <span class="indice-titulo">[Medicina interna](../medicina-interna/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">141 resúmenes · 385/385 temas</span>
+1.  <span class="indice-titulo">[Medicina interna](../medicina-interna/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">145 resúmenes · 385/385 temas</span>
     <span class="indice-desc">Diez subespecialidades y urgencias</span>
 
 1.  <span class="indice-titulo">[Cirugía](../cirugia/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">38 resúmenes · 151/151 temas</span>
@@ -24,7 +24,7 @@ Todas las especialidades del perfil EUNACOM v3, con sus resúmenes y el avance d
 1.  <span class="indice-titulo">[Pediatría](../pediatria/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">35 resúmenes · 190/190 temas</span>
     <span class="indice-desc">Recién nacido, niño y adolescente</span>
 
-1.  <span class="indice-titulo">[Psiquiatría](../psiquiatria/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">16 resúmenes · 52/52 temas</span>
+1.  <span class="indice-titulo">[Psiquiatría](../psiquiatria/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">17 resúmenes · 52/52 temas</span>
     <span class="indice-desc">Trastornos del ánimo, ansiedad, psicosis y adicciones</span>
 
 1.  <span class="indice-titulo">[Especialidades](../especialidades/index.md)</span><span class="indice-relleno"></span><span class="indice-cifras">27 resúmenes · 157/157 temas</span>

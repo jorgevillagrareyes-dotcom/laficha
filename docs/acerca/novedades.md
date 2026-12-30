@@ -7,6 +7,18 @@ hide:
 
 Los cambios más recientes de La Ficha, del más nuevo al más antiguo. Cuando se actualiza un resumen por una guía nueva, su ficha muestra la fecha en **Revisado**. Si encuentras un error, usa el botón **"¿Encontraste un error?"** al final de cada página.
 
+## Diciembre de 2026
+
+### 30 de diciembre: guías nuevas y seis temas para el internado
+
+- **Guías actualizadas**:
+    - [Diabetes tipo 2](../endocrinologia/diabetes-mellitus-tipo-2.md), [diabetes tipo 1](../endocrinologia/diabetes-tipo-1-y-otros-tipos.md), [diabetes y embarazo](../endocrinologia/diabetes-y-embarazo.md), [complicaciones crónicas](../endocrinologia/complicaciones-cronicas-de-la-diabetes.md) e [hipoglicemia](../endocrinologia/hipoglicemia.md): **ADA 2027** (monitoreo continuo y GMI, iSGLT2 para prevenir la ERC, Lp(a), meta inicial de baja de peso de 5–7 %, insulina semanal, retinografía cada 2 años si está en metas).
+    - [ACV](../neurologia/accidente-cerebrovascular.md) y [crisis hipertensiva](../cardiologia/crisis-hipertensiva.md): guía **AHA/ASA 2026** de hemorragia intracerebral (código HIC, PAS 130–140, reversión con complejo protrombínico, reinicio de antitrombóticos).
+    - [Hipertensión arterial](../cardiologia/hipertension-arterial.md): guía global **ISH 2026** (presión elevada 130–139/80–89, atención esencial y óptima).
+    - [Dislipidemia](../endocrinologia/dislipidemia.md): guía **ACC/AHA 2026** de prevención primaria cardiovascular.
+    - [Cirrosis](../gastroenterologia/cirrosis-y-complicaciones.md): guías **ACG 2026** de encefalopatía hepática y de cuidados preventivos.
+- **Páginas nuevas**: [shock](../cardiologia/shock.md), [síncope en el adulto](../cardiologia/sincope.md), [anafilaxia en el adulto](../reumatologia/anafilaxia.md), [intoxicaciones agudas por fármacos y plaguicidas](../psiquiatria/intoxicaciones-agudas-por-farmacos-y-plaguicidas.md), [cuidados paliativos y fin de vida](../hematologia/cuidados-paliativos-y-fin-de-vida.md) y, en Indicaciones, [transfusión de hemocomponentes](../indicaciones/transfusion.md).
+
 ## Noviembre de 2026
 
 ### 25 de noviembre: fichas en PDF para imprimir

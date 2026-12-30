@@ -125,6 +125,8 @@ nav:
               - "Miocardiopatías": cardiologia/miocardiopatias.md
               - "Paro cardiorrespiratorio y arritmias con compromiso hemodinámico": cardiologia/paro-cardiorrespiratorio-y-arritmias.md
               - "Pericarditis aguda, derrame pericárdico y taponamiento cardíaco": cardiologia/pericarditis-y-taponamiento.md
+              - "Shock: enfoque general, cardiogénico, hipovolémico y obstructivo": cardiologia/shock.md
+              - "Síncope en el adulto": cardiologia/sincope.md
               - "Síndrome aórtico agudo: disección aórtica, hematoma intramural y úlcera penetrante": cardiologia/sindrome-aortico-agudo.md
               - "Síndrome coronario agudo": cardiologia/sindrome-coronario-agudo.md
               - "Valvulopatías, paciente con soplo y fiebre reumática": cardiologia/valvulopatias-y-soplos.md
@@ -228,6 +230,7 @@ nav:
               - hematologia/index.md
               - "Anemias: enfoque, ferropénica, de enfermedades crónicas, megaloblástica y hemolítica": hematologia/anemias.md
               - "Coagulopatías, coagulación intravascular diseminada y reversión de anticoagulantes": hematologia/coagulopatias-cid-y-reversion-de-anticoagulantes.md
+              - "Cuidados paliativos y fin de vida en el hospitalizado": hematologia/cuidados-paliativos-y-fin-de-vida.md
               - "Gammapatías monoclonales y mieloma múltiple": hematologia/gammapatias-monoclonales-y-mieloma-multiple.md
               - "Leucemias agudas y crónicas, reacción leucemoide y síndrome leucoeritroblástico": hematologia/leucemias-agudas-y-cronicas.md
               - "Linfomas: linfoma de Hodgkin y linfomas no Hodgkin": hematologia/linfomas.md
@@ -269,6 +272,7 @@ nav:
               - "Vértigo: síndromes vertiginosos periféricos y centrales": neurologia/vertigo.md
           - Reumatología:
               - reumatologia/index.md
+              - "Anafilaxia en el adulto": reumatologia/anafilaxia.md
               - "Artrosis, reumatismos de partes blandas, síndrome de túnel carpiano y fibromialgia": reumatologia/artrosis-y-reumatismos-de-partes-blandas.md
               - "Lumbago, lumbociática, cervicalgia y columna dolorosa (incluido el lumbago infeccioso y tumoral)": reumatologia/lumbago-lumbociatica-y-cervicalgia.md
               - "Lupus eritematoso sistémico, síndrome antifosfolípidos, Sjögren, esclerosis sistémica, miopatías inflamatorias y vasculitis": reumatologia/lupus-y-otras-mesenquimopatias.md
@@ -412,6 +416,7 @@ nav:
           - "Enuresis y encopresis": psiquiatria/enuresis-y-encopresis.md
           - "Esquizofrenia y otros trastornos psicóticos": psiquiatria/esquizofrenia-y-trastornos-psicoticos.md
           - "Fundamentos de psiquiatría: clasificaciones, examen mental, desarrollo a lo largo del ciclo vital e higiene del sueño y de la alimentación": psiquiatria/fundamentos-clasificaciones-desarrollo-e-higiene.md
+          - "Intoxicaciones agudas por fármacos y plaguicidas en el adulto": psiquiatria/intoxicaciones-agudas-por-farmacos-y-plaguicidas.md
           - "Intoxicación por sustancias psicoactivas": psiquiatria/intoxicacion-por-sustancias-psicoactivas.md
           - "Maltrato infantil, maltrato al adulto mayor, violencia intrafamiliar y nociones de psiquiatría forense": psiquiatria/maltrato-violencia-intrafamiliar-y-psiquiatria-forense.md
           - "Sexualidad humana, respuesta sexual, disfunciones sexuales y disforia de género": psiquiatria/sexualidad-disfunciones-sexuales-y-disforia-de-genero.md
@@ -486,6 +491,7 @@ nav:
           - Tromboprofilaxis y anticoagulación: indicaciones/tromboprofilaxis.md
           - Cuidados de enfermería y otros: indicaciones/enfermeria.md
           - Insulina en el hospitalizado: indicaciones/insulina.md
+          - Transfusión de hemocomponentes: indicaciones/transfusion.md
       - Procedimientos:
           - procedimientos/index.md
           - Accesos vasculares y muestras:

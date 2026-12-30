@@ -7,7 +7,7 @@ hide:
 
 # Índice alfabético
 
-Los **294 resúmenes** de La Ficha ordenados de la A a la Z, con su especialidad.
+Los **299 resúmenes** de La Ficha ordenados de la A a la Z, con su especialidad.
 
 <p class="az-letras"><a href="#a">A</a> <a href="#b">B</a> <a href="#c">C</a> <a href="#d">D</a> <a href="#e">E</a> <a href="#f">F</a> <a href="#g">G</a> <a href="#h">H</a> <a href="#i">I</a> <a href="#l">L</a> <a href="#m">M</a> <a href="#n">N</a> <a href="#o">O</a> <a href="#p">P</a> <a href="#q">Q</a> <a href="#r">R</a> <a href="#s">S</a> <a href="#t">T</a> <a href="#u">U</a> <a href="#v">V</a></p>
 
@@ -25,6 +25,7 @@ Los **294 resúmenes** de La Ficha ordenados de la A a la Z, con su especialidad
 - [Agitación psicomotora y agresividad (con énfasis en el adulto mayor)](geriatria/agitacion-psicomotora-y-agresividad.md) <span class="az-esp">Geriatría</span>
 - [Alergias en el niño: alergia alimentaria, alergia a la proteína de leche de vaca, anafilaxia y rinitis alérgica](pediatria/alergias-en-el-nino-alergia-alimentaria-aplv-anafilaxia-y-rinitis.md) <span class="az-esp">Pediatría</span>
 - [Alopecias y vitíligo](especialidades/dermatologia/alopecias-y-vitiligo.md) <span class="az-esp">Dermatología</span>
+- [Anafilaxia en el adulto](reumatologia/anafilaxia.md) <span class="az-esp">Reumatología</span>
 - [Anemia ferropriva, síndrome purpúrico y trastornos de la coagulación en el niño](pediatria/anemia-ferropriva-sindrome-purpurico-y-trastornos-de-la-coagulacion.md) <span class="az-esp">Pediatría</span>
 - [Anemias: enfoque, ferropénica, de enfermedades crónicas, megaloblástica y hemolítica](hematologia/anemias.md) <span class="az-esp">Hemato-oncología</span>
 - [Anestesia general, regional y local, e intoxicación por anestésicos locales](cirugia/anestesia-y-perioperatorio/anestesia-y-anestesicos-locales.md) <span class="az-esp">Anestesia y perioperatorio</span>
@@ -79,6 +80,7 @@ Los **294 resúmenes** de La Ficha ordenados de la A a la Z, con su especialidad
 - [Control prenatal, edad gestacional, prevención de la isoinmunización Rh y derechos de la embarazada](ginecologia-obstetricia/control-prenatal-edad-gestacional-e-isoinmunizacion-rh.md) <span class="az-esp">Ginecología y obstetricia</span>
 - [Crisis epiléptica, epilepsia y estado epiléptico](neurologia/crisis-epileptica-y-estado-epileptico.md) <span class="az-esp">Neurología</span>
 - [Crisis hipertensiva](cardiologia/crisis-hipertensiva.md) <span class="az-esp">Cardiología</span>
+- [Cuidados paliativos y fin de vida en el hospitalizado](hematologia/cuidados-paliativos-y-fin-de-vida.md) <span class="az-esp">Hemato-oncología</span>
 
 </div>
 
@@ -232,6 +234,7 @@ Los **294 resúmenes** de La Ficha ordenados de la A a la Z, con su especialidad
 - [Insuficiencia suprarrenal y crisis suprarrenal](endocrinologia/insuficiencia-suprarrenal.md) <span class="az-esp">Endocrinología, diabetes y nutrición</span>
 - [Intoxicación por monóxido de carbono, ahogamiento y cuerpo extraño en la vía aérea](respiratorio/intoxicacion-por-co-ahogamiento-y-cuerpo-extrano.md) <span class="az-esp">Enfermedades respiratorias</span>
 - [Intoxicación por sustancias psicoactivas](psiquiatria/intoxicacion-por-sustancias-psicoactivas.md) <span class="az-esp">Psiquiatría</span>
+- [Intoxicaciones agudas por fármacos y plaguicidas en el adulto](psiquiatria/intoxicaciones-agudas-por-farmacos-y-plaguicidas.md) <span class="az-esp">Psiquiatría</span>
 - [Intoxicaciones, BRUE, muerte súbita del lactante y prevención de accidentes](pediatria/intoxicaciones-brue-muerte-subita-del-lactante-y-prevencion-de-accidentes.md) <span class="az-esp">Pediatría</span>
 
 </div>
@@ -360,6 +363,8 @@ Los **294 resúmenes** de La Ficha ordenados de la A a la Z, con su especialidad
 - [Seguridad social y sistema de salud chileno: historia, organización, red asistencial, objetivos sanitarios y financiamiento](salud-publica/sistema-de-salud-chileno-y-seguridad-social.md) <span class="az-esp">Salud pública</span>
 - [Sepsis y shock séptico](infectologia/sepsis-y-shock-septico.md) <span class="az-esp">Enfermedades infecciosas</span>
 - [Sexualidad humana, respuesta sexual, disfunciones sexuales y disforia de género](psiquiatria/sexualidad-disfunciones-sexuales-y-disforia-de-genero.md) <span class="az-esp">Psiquiatría</span>
+- [Shock: enfoque general, cardiogénico, hipovolémico y obstructivo](cardiologia/shock.md) <span class="az-esp">Cardiología</span>
+- [Síncope en el adulto](cardiologia/sincope.md) <span class="az-esp">Cardiología</span>
 - [Síndrome aórtico agudo: disección aórtica, hematoma intramural y úlcera penetrante](cardiologia/sindrome-aortico-agudo.md) <span class="az-esp">Cardiología</span>
 - [Síndrome bronquial obstructivo, bronquiolitis, asma del niño y enfermedad pulmonar crónica](pediatria/sindrome-bronquial-obstructivo-bronquiolitis-y-asma.md) <span class="az-esp">Pediatría</span>
 - [Síndrome cardiopulmonar por hantavirus y leptospirosis](infectologia/hantavirus-y-leptospirosis.md) <span class="az-esp">Enfermedades infecciosas</span>

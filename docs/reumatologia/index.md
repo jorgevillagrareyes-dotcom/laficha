@@ -12,6 +12,7 @@ Temario según el perfil EUNACOM v3 (2026). Cada situación indica el nivel exig
 
 ## Resúmenes disponibles
 
+- :material-check-circle:{ .ok title="Resumen disponible" } [Anafilaxia en el adulto](anafilaxia.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Artrosis, reumatismos de partes blandas, síndrome de túnel carpiano y fibromialgia](artrosis-y-reumatismos-de-partes-blandas.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Lumbago, lumbociática, cervicalgia y columna dolorosa (incluido el lumbago infeccioso y tumoral)](lumbago-lumbociatica-y-cervicalgia.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Lupus eritematoso sistémico, síndrome antifosfolípidos, Sjögren, esclerosis sistémica, miopatías inflamatorias y vasculitis](lupus-y-otras-mesenquimopatias.md)

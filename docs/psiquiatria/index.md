@@ -15,6 +15,7 @@ hide:
 - :material-check-circle:{ .ok title="Resumen disponible" } [Enuresis y encopresis](enuresis-y-encopresis.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Esquizofrenia y otros trastornos psicóticos](esquizofrenia-y-trastornos-psicoticos.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Fundamentos de psiquiatría: clasificaciones, examen mental, desarrollo a lo largo del ciclo vital e higiene del sueño y de la alimentación](fundamentos-clasificaciones-desarrollo-e-higiene.md)
+- :material-check-circle:{ .ok title="Resumen disponible" } [Intoxicaciones agudas por fármacos y plaguicidas en el adulto](intoxicaciones-agudas-por-farmacos-y-plaguicidas.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Intoxicación por sustancias psicoactivas](intoxicacion-por-sustancias-psicoactivas.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Maltrato infantil, maltrato al adulto mayor, violencia intrafamiliar y nociones de psiquiatría forense](maltrato-violencia-intrafamiliar-y-psiquiatria-forense.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Sexualidad humana, respuesta sexual, disfunciones sexuales y disforia de género](sexualidad-disfunciones-sexuales-y-disforia-de-genero.md)

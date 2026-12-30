@@ -14,6 +14,7 @@ Temario según el perfil EUNACOM v3 (2026). Cada situación indica el nivel exig
 
 - :material-check-circle:{ .ok title="Resumen disponible" } [Anemias: enfoque, ferropénica, de enfermedades crónicas, megaloblástica y hemolítica](anemias.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Coagulopatías, coagulación intravascular diseminada y reversión de anticoagulantes](coagulopatias-cid-y-reversion-de-anticoagulantes.md)
+- :material-check-circle:{ .ok title="Resumen disponible" } [Cuidados paliativos y fin de vida en el hospitalizado](cuidados-paliativos-y-fin-de-vida.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Gammapatías monoclonales y mieloma múltiple](gammapatias-monoclonales-y-mieloma-multiple.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Leucemias agudas y crónicas, reacción leucemoide y síndrome leucoeritroblástico](leucemias-agudas-y-cronicas.md)
 - :material-check-circle:{ .ok title="Resumen disponible" } [Linfomas: linfoma de Hodgkin y linfomas no Hodgkin](linfomas.md)
