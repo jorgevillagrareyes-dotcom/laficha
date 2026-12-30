@@ -2081,6 +2081,7 @@ especialidades:
       seg: Derivar
       resumen:
       - pediatria/cardiopatias-congenitas-soplos-insuficiencia-cardiaca-arritmias-sincope-y-endocarditis.md
+      - cardiologia/sincope.md
     - codigo: 2.01.1.054
       nombre: Soplos
       dx: Específico
