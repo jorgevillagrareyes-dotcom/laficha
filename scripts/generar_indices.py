@@ -537,6 +537,7 @@ def main():
         "          - Tromboprofilaxis y anticoagulación: indicaciones/tromboprofilaxis.md",
         "          - Cuidados de enfermería y otros: indicaciones/enfermeria.md",
         "          - Insulina en el hospitalizado: indicaciones/insulina.md",
+        "          - Transfusión de hemocomponentes: indicaciones/transfusion.md",
         "      - Procedimientos:",
         "          - procedimientos/index.md",
         "          - Accesos vasculares y muestras:",

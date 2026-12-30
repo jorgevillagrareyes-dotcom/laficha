@@ -27,6 +27,7 @@ Una indicación ordenada evita olvidos. El orden más usado en las salas chilena
 | 9 | **Cuidados de enfermería** | Signos vitales, HGT, balance, sondas, aislamiento, prevención | [Cuidados de enfermería y otros](enfermeria.md) |
 | 10 | **Otros** | Exámenes, kinesioterapia, interconsultas, protección gástrica | [Cuidados de enfermería y otros](enfermeria.md#otros) |
 | — | **Glicemia** | ¿Cómo indico la insulina sin dejar solo "cristalina según esquema"? | [Insulina en el hospitalizado](insulina.md) |
+| — | **Transfusión** | ¿Cuándo transfundo glóbulos rojos, plaquetas o plasma, y cómo lo indico? | [Transfusión de hemocomponentes](transfusion.md) |
 
 ## Cinco reglas para cualquier indicación
 

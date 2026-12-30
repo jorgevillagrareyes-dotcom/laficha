@@ -111,7 +111,7 @@ En la **sala de medicina**, sin esos factores, la profilaxis **no está indicada
 
 ### Transfusión
 
-**Estrategia restrictiva** (AABB 2023): transfundir con **Hb < 7 g/dL** en el adulto hospitalizado estable; con **< 8 g/dL** en la cirugía cardíaca u ortopédica y en la enfermedad cardiovascular previa. Indicar **una unidad** y reevaluar, salvo hemorragia activa. Ver [anemias](../hematologia/anemias.md).
+**Estrategia restrictiva** (AABB 2023): transfundir con **Hb < 7 g/dL** en el adulto hospitalizado estable; con **< 8 g/dL** en la cirugía cardíaca u ortopédica y en la enfermedad cardiovascular previa. Indicar **una unidad** y reevaluar, salvo hemorragia activa. Ver [anemias](../hematologia/anemias.md) y [transfusión de hemocomponentes](transfusion.md).
 
 ### Kinesioterapia, interconsultas y otros
 
