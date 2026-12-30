@@ -226,6 +226,7 @@ grupos:
     seg: Derivar
     resumen:
     - infectologia/sepsis-y-shock-septico.md
+    - cardiologia/shock.md
   - codigo: 1.01.2.008
     nombre: Taponamiento pericárdico
     dx: Específico

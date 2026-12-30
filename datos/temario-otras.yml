@@ -685,6 +685,7 @@ especialidades:
       seg: Derivar
       resumen:
       - infectologia/sepsis-y-shock-septico.md
+      - cardiologia/shock.md
     generales:
     - codigo: 4.01.3.008
       nombre: Conceptos de manejo en situación de catástrofe (triage, extricación, inmovilización y transporte)
