@@ -14,10 +14,10 @@ tags:
 Neurología vascular · Medicina de urgencia · Medicina interna
 
 **Guías principales**
-AHA/ASA 2026: manejo precoz del ACV isquémico agudo (*Stroke*, 2026) · AHA/ASA 2022: hemorragia intracerebral espontánea · AHA/ASA 2021: prevención secundaria del ACV y la crisis isquémica transitoria · AHA/ASA 2023: hemorragia subaracnoidea aneurismática
+AHA/ASA 2026: manejo precoz del ACV isquémico agudo (*Stroke*, 2026) · AHA/ASA 2026: hemorragia intracerebral espontánea (*Stroke*, diciembre 2026; reemplaza la de 2022) · AHA/ASA 2021: prevención secundaria del ACV y la crisis isquémica transitoria · AHA/ASA 2023: hemorragia subaracnoidea aneurismática
 
 **Otras fuentes**
-Estudio PISCIS (Iquique, *Lancet* 2005) · GBD 2021 Stroke (*Lancet Neurol* 2024) · Ensayos CHANCE, POINT, AcT, TIMELESS, DAWN, ELAN, INTERACT3 y ANNEXA-I
+Estudio PISCIS (Iquique, *Lancet* 2005) · GBD 2021 Stroke (*Lancet Neurol* 2024) · Ensayos CHANCE, POINT, AcT, TIMELESS, DAWN, ELAN, INTERACT3, ANNEXA-I, TRIDENT y PRESTIGE-AF
 
 **GES**
 Sí: accidente cerebrovascular isquémico en personas de 15 años y más
@@ -26,7 +26,7 @@ Sí: accidente cerebrovascular isquémico en personas de 15 años y más
 1.10.2.007 Enfermedad cerebrovascular: isquémica, cardioembólica, hemorrágica y crisis isquémica transitoria (sospecha, inicial, derivar) · 1.10.2.008 Hemorragia subaracnoidea (sospecha, inicial)
 
 **Revisado**
-Septiembre 2026
+Diciembre 2026
 
 </div>
 
@@ -36,7 +36,7 @@ Septiembre 2026
     - **Trombólisis EV** en el ACV isquémico **< 4,5 h** del último momento visto sano: **tenecteplase 0,25 mg/kg** en bolo o **alteplase 0,9 mg/kg**. La presión debe estar **≤ 185/110** antes y **< 180/105** durante las 24 h siguientes.
     - **Trombectomía mecánica** en la **oclusión de un gran vaso** (carótida interna, M1, basilar) **hasta 24 h**, según la imagen. **No retrasar** la trombectomía para ver si responde a la trombólisis.
     - Sin terapia de reperfusión, **hipertensión permisiva** (tratar sólo si > **220/120**). Aspirina en las primeras 24–48 h y **doble antiagregación por 21 días** en el ACV menor o la crisis isquémica transitoria (CIT) de alto riesgo.
-    - En la **hemorragia intracerebral**: bajar la PAS a **~ 140 mmHg**, **revertir el anticoagulante** de inmediato, y controlar la glicemia, la temperatura y la deglución (*care bundle*).
+    - En la **hemorragia intracerebral** ("código HIC", AHA/ASA 2026): TC en **≤ 25 min**; en **≤ 60 min** el primer antihipertensivo, la **reversión del anticoagulante** y la interconsulta a neurocirugía; bajar la PAS a **130–140 mmHg** y controlar la glicemia, la temperatura y la deglución (*care bundle*).
     - **Prevención secundaria**: estatina de alta intensidad, PA **< 130/80**, anticoagulación con ACOD en la fibrilación auricular (**precoz**, según ELAN), y **endarterectomía** en la estenosis carotídea sintomática de 70–99 % **dentro de 2 semanas**.
 
 ## Definición
@@ -381,30 +381,28 @@ flowchart TD
 
 ### Hemorragia intracerebral
 
-!!! guia "AHA/ASA 2022 e INTERACT3"
-    - **Presión arterial**:
-        - En la HIC leve a moderada con PAS de 150–220, **bajar a ~ 140 mmHg** (rango 130–150).
-        - Hacerlo en forma **suave y sostenida**, sin caídas bruscas.
-        - **No** bajar a < 130 mmHg.
-    - ***Care bundle*** precoz (INTERACT3 redujo la mala evolución funcional):
-        - PAS < 140.
-        - **Glicemia** 110–140 (sin diabetes) o 140–180 (con diabetes).
-        - **Temperatura** ≤ 37,5 °C.
-        - **Revertir la anticoagulación** en la primera hora.
-    - **Suspender** antiagregantes y anticoagulantes. **No transfundir plaquetas** a usuarios de antiagregantes que no van a cirugía (ensayo PATCH: peor evolución).
+!!! guia "AHA/ASA 2026: hemorragia intracerebral espontánea"
+    - **Código HIC** (tiempos desde la llegada a urgencias): **TC en ≤ 25 min**; en **≤ 60 min**, el primer antihipertensivo, la **reversión del anticoagulante** y la **interconsulta a neurocirugía**. Idealmente, tratar dentro de las **6 h** del inicio.
+    - **Presión arterial aguda**:
+        - HIC leve a moderada con PAS **140–220**: bajar a **130–140 mmHg** en los primeros **30–60 min** de tratamiento (clase 1).
+        - Hacerlo en forma **suave y sostenida**; **no** bajar a < 130 mmHg.
+        - PAS **> 220**: bajar más lento (las caídas rápidas dañan el riñón).
+    - ***Care bundle*** precoz (INTERACT3 redujo la mala evolución funcional): PAS < 140, **glicemia** 110–140 (sin diabetes) o 140–180 (con diabetes), **temperatura** ≤ 37,5 °C y reversión del anticoagulante en la primera hora.
+    - **Suspender** antiagregantes y anticoagulantes, **sin esperar** las pruebas de coagulación. **No transfundir plaquetas** a usuarios de antiagregantes que no van a cirugía (daño).
     - **Neurocirugía**:
         - **Hematoma cerebeloso** > 3 cm, con compresión del tronco o hidrocefalia: **evacuación urgente**.
         - **Hidrocefalia**: ventriculostomía.
-        - **Hematomas supratentoriales lobares**: la cirugía mínimamente invasiva está en evaluación.
+        - **Hematoma lobar** moderado a grande, cerca de la superficie, en **< 80 años**: la guía 2026 acepta la **cirugía mínimamente invasiva** entre las **24 y 48 h**. No hay beneficio demostrado en los hematomas profundos.
     - **Profilaxis de TVP**: compresión neumática desde el ingreso; **heparina** en dosis profilácticas a las **24–48 h** si el hematoma está estable.
     - **Crisis epilépticas**: tratarlas, pero **no** usar anticonvulsivantes profilácticos.
+    - **Rehabilitación**: desde las **24–48 h** si está estable; nada intensivo en las primeras 24 h.
 
 !!! dosis "Reversión de anticoagulantes en la hemorragia intracraneana"
     | Anticoagulante | Reversión |
     |---|---|
-    | **Warfarina o acenocumarol** (INR ≥ 1,4) | **Concentrado de complejo protrombínico de 4 factores** (25–50 U/kg según el INR) + **vitamina K 10 mg EV**. El plasma fresco congelado es inferior (más lento y con más volumen) |
+    | **Warfarina o acenocumarol** (INR ≥ 2 según la AHA/ASA 2026; muchos protocolos revierten desde INR ≥ 1,4) | **Concentrado de complejo protrombínico de 4 factores** (25–50 U/kg según el INR) + **vitamina K 10 mg EV**. El plasma fresco congelado es inferior (más lento y con más volumen) |
     | **Dabigatrán** | **Idarucizumab 5 g** EV (2 × 2,5 g) |
-    | **Rivaroxabán, apixabán, edoxabán** | **Andexanet alfa** (ANNEXA-I, 2024: mejor control del hematoma pero **más eventos trombóticos**) o **complejo protrombínico 50 U/kg** (la opción disponible habitualmente) |
+    | **Rivaroxabán, apixabán, edoxabán** | **Complejo protrombínico de 4 factores 50 U/kg** (la AHA/ASA 2026 lo considera razonable, clase 2b). El **andexanet alfa** (ANNEXA-I, 2024: mejor control del hematoma pero **más eventos trombóticos**) quedó fuera de la guía 2026 |
     | **Heparina no fraccionada** | **Protamina** 1 mg por cada 100 U de heparina de las últimas 2–3 h (máximo 50 mg) |
     | **Heparina de bajo peso molecular** | Protamina (reversión parcial) |
     | **Trombólisis** reciente | Crioprecipitado, ácido tranexámico |
@@ -461,7 +459,7 @@ flowchart TD
 | **Foramen oval permeable** | **Cierre percutáneo** en los pacientes de **18–60 años** con infarto embólico sin otra causa |
 | **Diabetes** | HbA1c < 7 %; preferir **arGLP-1** o **iSGLT2** con beneficio cardiovascular |
 | **Estilo de vida** | **Dejar de fumar**, limitar el alcohol, actividad física, dieta mediterránea, bajar de peso, tratar la **apnea del sueño** |
-| **Después de una HIC** | Control estricto de la PA. En la fibrilación auricular, reiniciar la anticoagulación o evaluar el cierre de la orejuela según el riesgo (decisión del especialista) |
+| **Después de una HIC** | PA **< 130/80** (AHA/ASA 2026); si la PAS sigue en 130–160, un **comprimido único con 3 antihipertensivos en dosis bajas** (ensayo TRIDENT: menos ACV recurrente). **No** usar AINE en forma crónica. En la fibrilación auricular, reiniciar un ACOD es una decisión compartida con beneficio neto incierto (clase 2b): menos infarto, pero más HIC recurrente. Con válvula mecánica, reiniciar la anticoagulación a los **6–14 días**. El cierre de la orejuela no es una alternativa establecida |
 
 ## Complicaciones
 
@@ -530,8 +528,8 @@ flowchart TD
 ??? repaso "3. Hombre de 80 años, usuario de apixabán por fibrilación auricular, con cefalea, hemiparesia izquierda y Glasgow 13. PA 205/110. La TC muestra un hematoma talámico derecho de 20 mL sin inundación ventricular. ¿Cuál es el manejo inicial?"
     **Hemorragia intracerebral asociada a un anticoagulante**.
 
-    - **Suspender el apixabán** y **revertir** con complejo protrombínico (50 U/kg) o andexanet alfa.
-    - **Bajar la PAS a ~ 140 mmHg** (130–150) en forma suave con labetalol o nicardipino EV.
+    - **Suspender el apixabán** y **revertir** con complejo protrombínico de 4 factores (50 U/kg) en **≤ 60 min**.
+    - **Bajar la PAS a 130–140 mmHg** en forma suave con labetalol o nicardipino EV (parte > 200: descenso más lento, sin caídas bruscas).
     - *Care bundle*: glicemia, temperatura, evaluación de la deglución.
     - Hospitalizar en una **unidad de paciente crítico o de ACV**, con TC de control por riesgo de crecimiento.
     - **Puntaje ICH = 1** (edad ≥ 80): mortalidad estimada de ~ 13 %.
@@ -564,7 +562,7 @@ flowchart TD
 ## Referencias
 
 1. Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2026;57(8):e316–e436.
-2. Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2022;53:e282–e361.
+2. Ziai WC, Sheth KN, Mack WJ, et al. 2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* Publicado en línea el 17 de diciembre de 2026. [PubMed](https://pubmed.ncbi.nlm.nih.gov/43202381/)
 3. Kleindorfer DO, Towfighi A, Chaturvedi S, et al. 2021 Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2021;52:e364–e467.
 4. Hoh BL, Ko NU, Amin-Hanjani S, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2023;54:e314–e370. doi:[10.1161/STR.0000000000000436](https://doi.org/10.1161/STR.0000000000000436)
 5. GBD 2021 Stroke Risk Factor Collaborators. Global, regional, and national burden of stroke and its risk factors, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet Neurol.* 2024;23:973–1003. doi:[10.1016/S1474-4422(24)00369-7](https://doi.org/10.1016/S1474-4422(24)00369-7)
@@ -580,3 +578,4 @@ flowchart TD
 15. Johnston SC, Rothwell PM, Nguyen-Huynh MN, et al. Validation and refinement of scores to predict very early stroke risk after transient ischaemic attack. *Lancet.* 2007;369:283–292. doi:[10.1016/S0140-6736(07)60150-0](https://doi.org/10.1016/S0140-6736(07)60150-0)
 16. North American Symptomatic Carotid Endarterectomy Trial Collaborators. Beneficial effect of carotid endarterectomy in symptomatic patients with high-grade carotid stenosis. *N Engl J Med.* 1991;325:445–453.
 17. Mokli Y, Pfaff J, Pinto dos Santos D, Herweh C, Nagel S. Computer-aided imaging analysis in acute ischemic stroke – background and clinical applications. *Neurol Res Pract.* 2019;1:23. doi:[10.1186/s42466-019-0028-y](https://doi.org/10.1186/s42466-019-0028-y)
+18. Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2022;53:e282–e361.
