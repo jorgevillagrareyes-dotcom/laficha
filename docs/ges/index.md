@@ -190,7 +190,7 @@ Fuentes del listado: Superintendencia de Salud, [Circular IF N.° 517, de 2025](
 ### N.° 4. Alivio del dolor y cuidados paliativos por cáncer
 
 **Guía MINSAL:** [Alivio del dolor por cáncer avanzado y cuidados paliativos](https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/alivio-del-dolor-por-cancer-avanzado-y-cuidados-paliativos/recomendaciones/)  
-**En La Ficha:** [Manejo del dolor](../cirugia/anestesia-y-perioperatorio/manejo-del-dolor.md)
+**En La Ficha:** [Manejo del dolor](../cirugia/anestesia-y-perioperatorio/manejo-del-dolor.md) · [Cuidados paliativos y fin de vida](../hematologia/cuidados-paliativos-y-fin-de-vida.md)
 
 ### N.° 8. Cáncer de mama en personas de 15 años y más
 
