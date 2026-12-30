@@ -14,7 +14,7 @@ tags:
 Gastroenterología · Hepatología · Paciente hospitalizado
 
 **Guías principales**
-Baveno VIII (2026) · AASLD 2024: hipertensión portal y várices · AASLD 2021: ascitis, peritonitis bacteriana espontánea y síndrome hepatorrenal · EASL 2018: cirrosis descompensada · EASL 2022: encefalopatía hepática · ADQI/ICA 2024: lesión renal aguda en la cirrosis
+Baveno VIII (2026) · AASLD 2024: hipertensión portal y várices · AASLD 2021: ascitis, peritonitis bacteriana espontánea y síndrome hepatorrenal · EASL 2018: cirrosis descompensada · ACG 2026 y EASL 2022: encefalopatía hepática · ACG 2026: cuidados preventivos en la cirrosis · ADQI/ICA 2024: lesión renal aguda en la cirrosis
 
 **Otras fuentes**
 Baveno VII (2022; sigue vigente en lo que Baveno VIII no revisó) · BSG 2021 (ascitis) · Ensayo CONFIRM (terlipresina, 2021) · MINSAL 2025 (GES)
@@ -26,7 +26,7 @@ Baveno VII (2022; sigue vigente en lo que Baveno VIII no revisó) · BSG 2021 (a
 Sí: tratamiento farmacológico tras el alta hospitalaria por cirrosis hepática (problema 88, desde diciembre de 2025)
 
 **Revisado**
-Noviembre 2026
+Diciembre 2026
 
 </div>
 
@@ -210,7 +210,10 @@ flowchart TD
     - **Tamizaje de hepatocarcinoma**: **ecografía ± AFP cada 6 meses**.
     - **Várices**: carvedilol si hay HPCS, o endoscopía según Baveno VIII.
     - **Nutrición**: **35 kcal/kg/día** y **proteínas 1,2–1,5 g/kg/día** (**no restringir proteínas**, ni siquiera en la encefalopatía), **colación nocturna**, evitar ayunos prolongados; tratar la **sarcopenia**.
-    - **Vacunas**: hepatitis A y B, influenza, neumococo, COVID-19.
+    - **Vacunas**: medir inmunidad contra hepatitis A y B y vacunar si no hay protección; influenza y COVID-19 a todos; neumococo; **virus respiratorio sincicial (VRS) desde los 50 años** (ACG 2026).
+    - **Osteoporosis**: si la tiene, la ACG 2026 sugiere **bisfosfonatos** para reducir fracturas.
+    - **Ejercicio**: aeróbico y de **fuerza**, estructurado, con apoyo de nutricionista; dejar de fumar.
+    - **Aspirina**: **no** sirve para prevenir el hepatocarcinoma (ACG 2026).
     - **Evitar**: **AINE**, aminoglicósidos, **benzodiacepinas** y opioides, IECA/ARA-II en la ascitis; **paracetamol** es seguro hasta **2 g/día**.
     - **Derivar** a hepatología y evaluar **trasplante** si hay **MELD ≥ 15**, descompensación o hepatocarcinoma.
 
@@ -255,7 +258,7 @@ flowchart TD
 
 | Situación | Profilaxis |
 |---|---|
-| **Hemorragia digestiva** en el cirrótico | **Ceftriaxona 1 g/día EV** por hasta **7 días** |
+| **Hemorragia digestiva** en el cirrótico | **Ceftriaxona 1 g/día EV** por hasta **7 días** (Baveno); la ACG 2026 sugiere un curso corto de **2–3 días** |
 | **Después de un episodio de PBE** (secundaria) | **Norfloxacino 400 mg/día** (o ciprofloxacino 500 mg/día, o cotrimoxazol) **indefinida** |
 | **Primaria**: proteínas del líquido < 1,5 g/dL **y** enfermedad avanzada (Child-Pugh ≥ 9 con bilirrubina ≥ 3 mg/dL, o creatinina ≥ 1,2 mg/dL, BUN ≥ 25 mg/dL o Na ≤ 130 mEq/L) | Norfloxacino o ciprofloxacino |
 
@@ -282,14 +285,20 @@ flowchart TD
 
 ### Encefalopatía hepática
 
-!!! dosis "Encefalopatía hepática manifiesta (EASL 2022)"
+!!! dosis "Encefalopatía hepática manifiesta (ACG 2026 y EASL 2022)"
     1. **Buscar y tratar el desencadenante** (presente en ~ 90 %): **infecciones** (PBE, ITU, neumonía), **hemorragia digestiva**, **constipación**, **diuréticos** con hipovolemia, **hipokalemia** o alcalosis, **hiponatremia**, **sedantes** (benzodiacepinas, opioides), lesión renal, TIPS, falta de adherencia a la lactulosa.
-    2. **Lactulosa**: **25 mL c/1–2 h** hasta lograr una deposición, luego ajustar a **2–3 deposiciones blandas al día**; por SNG o en **enema** (300 mL en 700 mL de agua) si el paciente no puede tragar. El **polietilenglicol** es una alternativa eficaz.
-    3. **Proteger la vía aérea** en los grados 3–4 (UCI).
-    4. **Nutrición**: **no restringir proteínas**.
-    5. **Prevención secundaria**: **lactulosa** tras el primer episodio; agregar **rifaximina 550 mg c/12 h** tras una **recurrencia**.
+    2. **Lactulosa**: **25 mL c/1–2 h** hasta lograr una deposición, luego ajustar a **2–3 deposiciones blandas al día** (**Bristol 3–5**); por SNG o en **enema** (300 mL en 700 mL de agua) si el paciente no puede tragar. El **polietilenglicol de alto volumen** es una alternativa en el hospital cuando se necesita una evacuación rápida.
+    3. **Rifaximina**: en el episodio agudo, la ACG 2026 sugiere **agregarla a la lactulosa** en vez de usar lactulosa sola.
+    4. **Proteger la vía aérea** en los grados 3–4 (UCI).
+    5. **Nutrición**: **no restringir proteínas**; multivitamínico y **tiamina**; colación nocturna.
+    6. **Prevención secundaria**: **lactulosa** tras el primer episodio; agregar **rifaximina 550 mg c/12 h** si recurre pese a la lactulosa.
 
-- **Encefalopatía mínima o encubierta**: afecta la calidad de vida y la conducción de vehículos; puede tratarse con lactulosa.
+- **Encefalopatía mínima o encubierta** (hasta **60 %** de los cirróticos): afecta la calidad de vida y la conducción de vehículos. Se diagnostica con **una sola prueba cognitiva validada** (por ejemplo, el *animal naming test*: nombrar animales en 1 minuto). La ACG 2026 sugiere un **ensayo de lactulosa** (curso de unas 8 semanas, evaluando la respuesta); la rifaximina sola no se recomienda como prevención primaria.
+
+!!! guia "ACG 2026: qué no hacer en la encefalopatía hepática"
+    - **No** medir el **amonio** para diagnosticarla ni para guiar el tratamiento. Si se pide, la muestra va sin torniquete, en hielo y se procesa en 30 minutos.
+    - **No** pedir neuroimagen de rutina en el cirrótico confuso **sin focalidad**.
+    - **No** restringir proteínas.
 
 ### Trasplante hepático
 
@@ -367,3 +376,5 @@ flowchart TD
 9. Wong F, Pappas SC, Curry MP, et al. Terlipressin plus Albumin for the Treatment of Type 1 Hepatorenal Syndrome. *N Engl J Med.* 2021;384:818–828.
 10. Sort P, Navasa M, Arroyo V, et al. Effect of intravenous albumin on renal impairment and mortality in patients with cirrhosis and spontaneous bacterial peritonitis. *N Engl J Med.* 1999;341:403–409.
 11. Ministerio de Salud de Chile. Chile garantiza 90 problemas de salud con inversión récord (Decreto GES 2025–2028). Diciembre 2025. [minsal.cl](https://www.minsal.cl/chile-garantiza-90-problemas-de-salud-con-inversion-record-de-100-mil-millones-anuales/)
+12. Bajaj JS, et al. ACG Clinical Guideline: Hepatic Encephalopathy. *Am J Gastroenterol.* 2026;121(3):588–618. doi:[10.14309/ajg.0000000000003899](https://doi.org/10.14309/ajg.0000000000003899)
+13. Tapper EB, et al. ACG Clinical Guideline: Preventive Care for Patients with Cirrhosis. *Am J Gastroenterol.* 2026. doi:[10.14309/ajg.0000000000004186](https://doi.org/10.14309/ajg.0000000000004186)
