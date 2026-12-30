@@ -14,7 +14,7 @@ tags:
 Diabetes · Endocrinología · Urgencia
 
 **Guías principales**
-ADA Standards of Care 2026 (secciones 6 y 16) · Endocrine Society 2023: manejo de personas con diabetes con alto riesgo de hipoglicemia · Endocrine Society 2009: trastornos hipoglicémicos del adulto (hipoglicemia sin diabetes)
+ADA Standards of Care 2027 (sección 6) y 2026 (sección 16) · Endocrine Society 2023: manejo de personas con diabetes con alto riesgo de hipoglicemia · Endocrine Society 2009: trastornos hipoglicémicos del adulto (hipoglicemia sin diabetes)
 
 **Otras fuentes**
 Estudio HAT (24 países, 2016) · Vargas et al., Rev Med Chile 2017 (hipoglicemia en un servicio de urgencia chileno)
@@ -23,7 +23,7 @@ Estudio HAT (24 países, 2016) · Vargas et al., Rev Med Chile 2017 (hipoglicemi
 1.02.2.006 Hipoglicemias (específico, completo, completo)
 
 **Revisado**
-Septiembre 2026
+Diciembre 2026
 
 </div>
 

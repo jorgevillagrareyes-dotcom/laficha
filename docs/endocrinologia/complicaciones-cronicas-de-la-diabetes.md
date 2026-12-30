@@ -13,7 +13,7 @@ tags:
 Endocrinología · Nefrología · Oftalmología · Neurología · Cirugía vascular
 
 **Guías principales**
-ADA Standards of Care 2026 (secciones 11 y 12) · KDIGO 2022: diabetes en la ERC · Declaración de posición ADA 2017: neuropatía diabética · IWGDF 2023: pie diabético · ESC 2024: enfermedad arterial periférica
+ADA Standards of Care 2027 y 2026 (secciones 11 y 12) · KDIGO 2022: diabetes en la ERC · Declaración de posición ADA 2017: neuropatía diabética · IWGDF 2023: pie diabético · ESC 2024: enfermedad arterial periférica
 
 **Otras fuentes**
 Ensayos FIDELIO-DKD (finerenona, 2020) y FLOW (semaglutida, 2024) · Infección de pie diabético en Chile (Fica 2026)
@@ -25,7 +25,7 @@ Ensayos FIDELIO-DKD (finerenona, 2020) y FLOW (semaglutida, 2024) · Infección 
 1.02.1.010 Nefropatía incipiente (específico, completo, completo) · 1.02.1.011 Neuropatía diabética (sospecha, inicial, derivar) · 1.02.1.015 Retinopatía diabética (sospecha, inicial, derivar) · 1.02.1.019 Vasculopatía periférica (sospecha, inicial, derivar)
 
 **Revisado**
-Septiembre 2026
+Diciembre 2026
 
 </div>
 
@@ -36,7 +36,7 @@ Septiembre 2026
         - **Fondo de ojo** (cada 1–2 años si es normal).
         - **Examen del pie**: monofilamento, pulsos, piel.
     - **Nefropatía incipiente** = **RAC 30–300 mg/g** (albuminuria moderada) confirmada en 2 de 3 muestras.
-        - Tratamiento: **IECA o ARA-II** en dosis máxima tolerada + **iSGLT2** (TFGe ≥ 20).
+        - Tratamiento: **IECA o ARA-II** en dosis máxima tolerada + **iSGLT2** (TFGe ≥ 20). La ADA 2027 agrega los **iSGLT2 para prevenir la ERC** en la DM2 con enfermedad aterosclerótica o con riesgo de tenerla.
         - Si persiste la albuminuria: **finerenona** o **semaglutida**. Meta de PA **< 130/80**.
     - **Retinopatía**: no proliferativa → **proliferativa** y **edema macular**. Derivar a oftalmología (**GES 31**): anti-VEGF, láser, vitrectomía.
     - **Neuropatía**:
@@ -67,6 +67,7 @@ Septiembre 2026
 
 - La diabetes es la **principal causa de ERC terminal**, de **ceguera** en la edad laboral y de **amputación no traumática** de las extremidades inferiores.
 - La **polineuropatía** afecta hasta a la **mitad** de las personas con diabetes de larga evolución (ADA 2017); muchos son **asintomáticos**.
+- **ADA 2027**: en el pie de riesgo moderado a alto de úlcera se puede usar el **monitoreo remoto de la temperatura** del pie; las complicaciones graves (infección, isquemia, Charcot agudo) se derivan con urgencia.
 - La **úlcera del pie** precede a la mayoría de las amputaciones. Tras una úlcera, la recurrencia es muy frecuente: por eso el pie en **remisión** requiere un seguimiento estrecho (IWGDF 2023).
 - **FIDELIO-DKD** (5.734 pacientes con DM2 y ERC): la **finerenona** redujo el resultado renal compuesto (HR **0,82**).
 - **FLOW** (3.533 pacientes con DM2 y ERC): la **semaglutida** redujo el resultado renal principal en **24 %** (HR **0,76**) y la mortalidad cardiovascular.
@@ -135,7 +136,7 @@ flowchart TD
 
 | Etapa | Hallazgos | Conducta |
 |---|---|---|
-| **Sin retinopatía** | Fondo de ojo normal | Control cada 1–2 años |
+| **Sin retinopatía** | Fondo de ojo normal | Control **cada 2 años** si las metas glicémicas se cumplen (ADA 2027); si no, anual |
 | **No proliferativa leve** | Solo microaneurismas | Control anual |
 | **No proliferativa moderada** | Más que leve, menos que grave | Control en 6–12 meses |
 | **No proliferativa grave** (regla 4-2-1) | Hemorragias en **4** cuadrantes, rosarios venosos en **2**, o anomalías microvasculares intrarretinianas en **1** | Oftalmología pronto; considerar el láser |

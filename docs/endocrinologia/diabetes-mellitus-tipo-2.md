@@ -13,7 +13,7 @@ tags:
 Endocrinología y diabetes
 
 **Guía principal**
-ADA Standards of Care in Diabetes 2026 (Diabetes Care, enero 2026)
+ADA Standards of Care in Diabetes 2027 (Diabetes Care, enero 2027; publicado el 14 de diciembre de 2026) y 2026
 
 **Otras fuentes**
 IDF Diabetes Atlas 11.ª ed. (2025) · Guía GES MINSAL DM2 · Encuesta Nacional de Salud 2016–2017 · KDIGO 2022 diabetes y ERC
@@ -22,7 +22,7 @@ IDF Diabetes Atlas 11.ª ed. (2025) · Guía GES MINSAL DM2 · Encuesta Nacional
 Sí (problema de salud GES diabetes mellitus tipo 2)
 
 **Revisado**
-Septiembre 2026
+Diciembre 2026
 
 </div>
 
@@ -32,7 +32,8 @@ Septiembre 2026
     - **Meta general**: HbA1c **< 7 %**; individualizar (más estricta en jóvenes sanos, más laxa en adultos mayores frágiles).
     - **ADA 2026**: la elección del fármaco parte por la **protección cardiorrenal**. Los **iSGLT2** y los **agonistas GLP-1** con beneficio demostrado se indican en pacientes con enfermedad cardiovascular, IC o ERC **independiente de la HbA1c y de la metformina**.
     - Para **bajar peso**, los preferidos son **semaglutida** y **tirzepatida**. La metformina sigue siendo una primera opción razonable, pero ya no la única.
-    - El tratamiento incluye siempre **presión arterial < 130/80**, **estatina**, cese del tabaco y **tamizaje anual de complicaciones** (retina, riñón, pies).
+    - El tratamiento incluye siempre **presión arterial < 130/80**, **estatina**, cese del tabaco y **tamizaje de complicaciones** (retina, riñón, pies).
+    - **ADA 2027**: más **monitoreo continuo de glucosa**, **iSGLT2** también para **prevenir** la ERC, medir la **Lp(a)** una vez, meta inicial de baja de peso de **5–7 %** y la **insulina basal semanal** como opción.
 
 ## Definición
 
@@ -259,9 +260,9 @@ La DM2 no se diagnostica con imágenes, pero se usan para **tamizar y estudiar c
 | **HbA1c** | **< 7 %** | < 6,5 % si se logra sin hipoglicemia (jóvenes, diagnóstico reciente); **< 8 %** en adultos mayores frágiles, esperanza de vida limitada o hipoglicemias graves |
 | Glicemia de ayuno o preprandial | 80–130 mg/dL | |
 | Glicemia posprandial (1–2 h) | < 180 mg/dL | |
-| **Presión arterial** | **< 130/80 mmHg** | Si es seguro |
+| **Presión arterial** | **< 130/80 mmHg** | Si es seguro. ADA 2027: considerar **PAS < 120** con riesgo cardiovascular o renal alto (ensayo BPROAD), vigilando hipotensión e hiperkalemia |
 | **Colesterol LDL** | **< 70 mg/dL** (40–75 años con factores de riesgo); **< 55 mg/dL** con enfermedad cardiovascular establecida | Estatina en casi todos los adultos con diabetes de 40–75 años |
-| Peso | Baja de **5–15 %** | Mejora glicemia, presión, lípidos e hígado graso; con ≥ 15 % puede haber remisión |
+| Peso | Meta inicial de **5–7 %** (ADA 2027) | Una baja sostenida **> 10 %** da más beneficio, incluida la posible **remisión** de la DM2 |
 
 ### Medidas no farmacológicas (para todos)
 
@@ -305,6 +306,15 @@ flowchart TD
     - Considerar **terapia combinada inicial** si la HbA1c está **1,5–2 % sobre la meta**.
     - Iniciar **insulina** si hay **catabolismo** (baja de peso), síntomas de hiperglicemia, **HbA1c > 10 %** o **glicemia ≥ 300 mg/dL**.
     - Revisar el tratamiento cada **3–6 meses** y evitar la **inercia terapéutica**.
+
+!!! guia "Novedades ADA 2027 (14 de diciembre de 2026)"
+    - **Monitoreo continuo de glucosa**: se amplía y se puede ofrecer desde el diagnóstico. El **indicador de manejo de la glucosa (GMI)** del sensor, con **≥ 14 días** de datos, puede reemplazar a la HbA1c cuando esta no está disponible o no es confiable (ERC, anemia), junto con el tiempo en rango.
+    - **ERC**: considerar **iSGLT2 para prevenir la ERC** en la DM2 con enfermedad aterosclerótica o con riesgo de tenerla, y partir antes con iSGLT2 y arGLP-1 según el riesgo cardiorrenal absoluto.
+    - **Obesidad**: meta inicial de **5–7 %**; los tratamientos basados en **arGLP-1** son los preferidos, y se pueden considerar desde un IMC de 27–30 en casos seleccionados. No se recomiendan suplementos para bajar de peso.
+    - **MASH**: evaluar el riesgo de fibrosis; considerar **resmetirom** con fibrosis moderada a avanzada (F2–F3).
+    - **Insulina basal semanal** como opción, y guía para **bajar la insulina** al iniciar un arGLP-1.
+    - **Clasificación**: la **diabetes relacionada con la desnutrición** pasa a ser un tipo propio.
+    - **Salud mental**: tamizaje **anual** de depresión y periódico de ansiedad, trastornos de la conducta alimentaria y sueño.
 
 ### Fármacos
 
@@ -365,7 +375,8 @@ Situación muy frecuente para el interno:
 
 - **Presión arterial < 130/80 mmHg**: **IECA o ARA-II** como primera línea si hay albuminuria o enfermedad coronaria.
 - **Estatinas**: intensidad moderada en 40–75 años sin enfermedad CV; **alta intensidad** si hay enfermedad CV aterosclerótica o riesgo alto. Agregar ezetimibe o inhibidores de PCSK9 si no se logra la meta de LDL.
-- **Aspirina** 75–162 mg/día en prevención secundaria. En prevención primaria solo en casos seleccionados de alto riesgo y bajo riesgo de sangrado.
+- **Aspirina** 75–162 mg/día en prevención secundaria. En prevención primaria solo en casos seleccionados de alto riesgo y bajo riesgo de sangrado (uso selectivo, también en la guía ACC/AHA 2026 de prevención primaria).
+- **ADA 2027**: estimar el riesgo con las ecuaciones **PREVENT**, medir la **lipoproteína(a)** al menos una vez y usar la **apoB** para decidir cuándo intensificar. Un **calcio coronario de 0 no** justifica postergar el tratamiento del LDL. Ver [Dislipidemia](dislipidemia.md).
 
 ## Complicaciones
 
@@ -456,6 +467,7 @@ Clasificar el riesgo del pie en cada control (neuropatía, deformidades, enferme
 
 ## Referencias
 
+1. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2027. *Diabetes Care.* 2027;50(Suppl 1). Comunicado de la ADA del 14 de diciembre de 2026: [diabetes.org](https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027)
 1. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2026. *Diabetes Care.* 2026;49(Suppl 1). Secciones 2 (diagnóstico), 6 (metas glicémicas), 9 (tratamiento farmacológico), 10 (riesgo cardiovascular), 11 (ERC), 12 (retinopatía, neuropatía y pie) y 16 (hospital). [diabetesjournals.org/care](https://diabetesjournals.org/care/issue/49/Supplement_1)
 2. American Diabetes Association. Summary of Revisions: Standards of Care in Diabetes—2026. *Diabetes Care.* 2026;49(Suppl 1):S6.
 3. International Diabetes Federation. *IDF Diabetes Atlas*, 11.ª edición. Bruselas: IDF; 2025.

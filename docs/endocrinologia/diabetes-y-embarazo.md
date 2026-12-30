@@ -13,7 +13,7 @@ tags:
 Endocrinología y diabetes · Obstetricia (alto riesgo obstétrico) · Medicina interna · Atención primaria
 
 **Guías principales**
-Guía Perinatal MINSAL 2015 (capítulo de diabetes y embarazo, basado en la Guía Diabetes y Embarazo 2014) · ADA Standards of Care in Diabetes 2026, sección 15: diabetes en el embarazo
+Guía Perinatal MINSAL 2015 (capítulo de diabetes y embarazo, basado en la Guía Diabetes y Embarazo 2014) · ADA Standards of Care in Diabetes 2027 y 2026, sección 15: diabetes en el embarazo
 
 **Otras fuentes**
 HAPO (hiperglicemia y resultados del embarazo, 2008) · MiG (metformina frente a insulina, 2008) · TOBOGM (diabetes gestacional precoz, 2023) · CONCEPTT (monitoreo continuo en DM1, 2017) · Cohorte chilena CHiMINCs-II (Santiago, 2024 y 2026)
@@ -25,7 +25,7 @@ La **diabetes pregestacional** tipo 1 y tipo 2 está cubierta por sus problemas 
 1.02.1.002 Diabetes gestacional (específico, inicial, derivar) · 1.02.1.003 Diabetes mellitus pregestacional (específico, completo, completo)
 
 **Revisado**
-Octubre 2026
+Diciembre 2026
 
 </div>
 
@@ -235,7 +235,7 @@ flowchart TD
 
 - **DM1**: insulina **basal-bolo** (NPH en 2 dosis o análogos como detemir o glargina, + rápida o análogos prandiales), ~ **50 % basal** y 50 % prandial. Requerimientos promedio: **~ 0,7 U/kg** en el primer trimestre, con **caída** entre las semanas 7 y 15 (hipoglicemias), y **aumento** hasta ~ **0,9 U/kg** a las 29–34 semanas o más.
 - **DM2**: cambiar los orales por **insulina**; inicio con NPH **0,2 U/kg/día** si la descompensación es moderada, o **0,4–0,6 U/kg/día** (hospitalizada si la HbA1c es > 9 %); ajustes del **10 %** de la dosis.
-- **Monitoreo continuo de glucosa** en la DM1.
+- **Monitoreo continuo de glucosa** en la DM1. La **ADA 2027** pide **mantener el monitoreo continuo** que la paciente usaba antes del embarazo (cualquier diabetes previa) y usar **sistemas automatizados de insulina aprobados para el embarazo** en la DM1, que aumentan el tiempo en el rango del embarazo (63–140 mg/dL).
 - **Aspirina en dosis baja** (**100–150 mg en la noche**, desde **antes de las 16 semanas** hasta las 36) para prevenir la **preeclampsia** (ver [preeclampsia](../nefrologia/preeclampsia-y-sindrome-hipertensivo-del-embarazo.md)).
 - **Presión arterial**: tratar con fármacos seguros (**labetalol**, **nifedipino**, metildopa); **no** IECA ni ARA-II.
 - **Control obstétrico de alto riesgo** con un equipo multidisciplinario.

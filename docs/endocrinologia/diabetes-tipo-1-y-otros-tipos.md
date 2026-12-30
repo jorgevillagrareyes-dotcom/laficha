@@ -12,7 +12,7 @@ tags:
 Endocrinología y diabetes · Medicina interna · Pediatría (inicio) · Atención primaria
 
 **Guías principales**
-ADA/EASD 2026: manejo de la diabetes tipo 1 en adultos (consenso actualizado) · ADA Standards of Care in Diabetes 2026 · Endocrine Society 2022: hiperglicemia en el paciente hospitalizado (incluida la inducida por corticoides)
+ADA/EASD 2026: manejo de la diabetes tipo 1 en adultos (consenso actualizado) · ADA Standards of Care in Diabetes 2027 y 2026 · Endocrine Society 2022: hiperglicemia en el paciente hospitalizado (incluida la inducida por corticoides)
 
 **Otras fuentes**
 Teplizumab para retrasar la diabetes tipo 1 (Herold, *NEJM* 2019) · Incidencia de diabetes tipo 1 en Chile 2007–2023 (Kutz, *Pediatrics* 2026) · Superintendencia de Salud: GES diabetes tipo 1 y Ley Ricarte Soto (diabetes tipo 1 inestable severa)
@@ -24,7 +24,7 @@ Sí: diabetes mellitus tipo 1 (problema de salud n.º 6), en personas de **cualq
 1.02.1.004 Diabetes mellitus tipo 1 (específico, inicial, derivar) · 1.02.1.006 Diabetes por corticoides (específico, inicial, derivar)
 
 **Revisado**
-Octubre 2026
+Diciembre 2026
 
 </div>
 
@@ -176,7 +176,7 @@ flowchart TD
 !!! guia "Puntos clave (ADA 2026; ADA/EASD 2026)"
     - Ante una **diabetes de reciente diagnóstico** en un **adulto** con rasgos de DM1, medir **autoanticuerpos** (empezando por el anti-GAD65); el **péptido C** ayuda en los casos dudosos o de larga evolución.
     - El **tamizaje** con autoanticuerpos se ofrece a **familiares** de personas con DM1 (y cada vez más a la población general en programas específicos), para detectar las **etapas 1 y 2**, educar sobre los síntomas, **prevenir la cetoacidosis** del debut y considerar el **teplizumab** en la etapa 2.
-    - Todos los adultos con DM1 deberían tener acceso al **monitoreo continuo de glucosa** y considerar los **sistemas automatizados de administración de insulina**.
+    - Todos los adultos con DM1 deberían tener acceso al **monitoreo continuo de glucosa** y considerar los **sistemas automatizados de administración de insulina**. La **ADA 2027** amplía su uso (también en la DM2 con insulina y en el embarazo) y acepta el **GMI** del sensor en vez de la HbA1c cuando esta no es confiable.
 
 ## Laboratorio
 
