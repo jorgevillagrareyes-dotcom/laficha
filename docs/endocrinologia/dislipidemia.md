@@ -16,7 +16,7 @@ Endocrinología y nutrición · Cardiología preventiva · Medicina interna · A
 ACC/AHA y sociedades asociadas 2026: manejo de la dislipidemia (*J Am Coll Cardiol* y *Circulation*, 2026) · ESC/EAS 2025: actualización focalizada de la guía de dislipidemias 2019 (*Eur Heart J*, 2025)
 
 **Otras fuentes**
-Ecuaciones PREVENT (AHA 2024) · SCORE2 (ESC 2021) · ENS 2016–2017 · Ensayos IMPROVE-IT, FOURIER, CLEAR Outcomes y REDUCE-IT · Metaanálisis CTT
+ACC/AHA 2026: prevención primaria de la enfermedad cardiovascular (diciembre 2026) · Ecuaciones PREVENT (AHA 2024) · SCORE2 (ESC 2021) · ENS 2016–2017 · Ensayos IMPROVE-IT, FOURIER, CLEAR Outcomes y REDUCE-IT · Metaanálisis CTT
 
 **GES**
 No como problema propio. Se maneja en el Programa de Salud Cardiovascular (PSCV) de APS. Las estatinas forman parte del GES del IAM y del ACV isquémico (prevención secundaria)
@@ -25,7 +25,7 @@ No como problema propio. Se maneja en el Programa de Salud Cardiovascular (PSCV)
 1.01.1.005 y 1.02.1.007 Dislipidemias (específico, completo, completo) · 1.02.2.005 Hipertrigliceridemia grave (específico, inicial, derivar)
 
 **Revisado**
-Septiembre 2026
+Diciembre 2026
 
 </div>
 
@@ -264,9 +264,19 @@ Si la decisión sigue siendo dudosa, se puede medir el **calcio coronario (CAC)*
     - Menos grasas saturadas (< 10 % de las calorías) y **eliminar las grasas *trans***.
     - Más fibra, legumbres, frutas, verduras, frutos secos, pescado y aceite de oliva.
     - Menos azúcares refinados.
-- **Actividad física**: ≥ 150 min/semana de ejercicio moderado.
+- **Actividad física**: ≥ 150 min/semana de ejercicio aeróbico moderado y **ejercicios de fuerza ≥ 2 días por semana** (ACC/AHA 2026).
 - **Bajar de peso** (5–10 %): baja los TG y sube el HDL.
 - **Dejar de fumar** y **limitar el alcohol** (abstinencia si los TG están altos).
+
+!!! guia "ACC/AHA 2026: prevención primaria de la enfermedad cardiovascular"
+    La guía de **diciembre de 2026** reemplaza a la de 2019 y ordena la prevención a lo largo de la vida:
+
+    - **Riesgo**: ecuaciones **PREVENT** a **10 y 30 años**, ajustadas con los **factores que aumentan el riesgo** (historia familiar de enfermedad precoz, alteraciones de lípidos y biomarcadores, complicaciones del embarazo, enfermedades autoinmunes e inflamatorias), que se pueden usar desde la adultez joven. Si hay duda, **calcio coronario**.
+    - **Historia reproductiva** en todos los adultos: **preeclampsia**, **diabetes gestacional** y **parto prematuro** suben el riesgo; reevaluar en la perimenopausia y la menopausia. La **terapia hormonal** no se indica para prevenir la enfermedad cardiovascular.
+    - **Aspirina**: solo en forma **selectiva** en prevención primaria.
+    - **Estilo de vida**: patrones flexibles (DASH, mediterráneo o pescetariano) con poca sal y poca azúcar agregada; 150 min/semana de ejercicio aeróbico más **fuerza 2 días por semana**; evitar todo producto de tabaco o nicotina, incluido el cigarrillo electrónico y el humo ajeno; incluso poco alcohol sube la PA; evitar el consumo frecuente de **marihuana**.
+    - **Determinantes sociales**: preguntarlos de rutina.
+    - Primera guía ACC/AHA con recomendaciones para **niños y adolescentes**, y con un apartado para los **mayores de 75 años** (decisión compartida según fragilidad y expectativa de vida).
 
 ### Fármacos
 
@@ -444,3 +454,4 @@ Si la decisión sigue siendo dudosa, se puede medir el **calcio coronario (CAC)*
 10. Nissen SE, Lincoff AM, Brennan D, et al. Bempedoic Acid and Cardiovascular Outcomes in Statin-Intolerant Patients (CLEAR Outcomes). *N Engl J Med.* 2023;388:1353–1364. doi:[10.1056/NEJMoa2215024](https://doi.org/10.1056/NEJMoa2215024)
 11. Bhatt DL, Steg PG, Miller M, et al. Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia (REDUCE-IT). *N Engl J Med.* 2019;380:11–22. doi:[10.1056/NEJMoa1812792](https://doi.org/10.1056/NEJMoa1812792)
 12. Ministerio de Salud de Chile. Encuesta Nacional de Salud 2016–2017: segunda entrega de resultados. Santiago: MINSAL; 2018. [minsal.cl](https://www.minsal.cl/wp-content/uploads/2018/01/2-Resultados-ENS_MINSAL_31_01_2018.pdf)
+13. 2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. *J Am Coll Cardiol.* 2026. doi:[10.1016/j.jacc.2026.08.038](https://doi.org/10.1016/j.jacc.2026.08.038) · *Circulation.* 2026. doi:[10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
