@@ -14,7 +14,7 @@ tags:
 Cardiología · Nefrología · Geriatría
 
 **Guías principales**
-ESC 2024 (presión arterial elevada e hipertensión) · AHA/ACC 2025
+ESC 2024 (presión arterial elevada e hipertensión) · AHA/ACC 2025 · ISH 2026 (guía global, *J Hypertens*, octubre 2026)
 
 **Otras fuentes**
 ESH 2023 · Guía GES MINSAL HTA 2018 · Vía clínica HEARTS Chile (OPS/MINSAL) · OMS: informe mundial de hipertensión 2025
@@ -23,7 +23,7 @@ ESH 2023 · Guía GES MINSAL HTA 2018 · Vía clínica HEARTS Chile (OPS/MINSAL)
 Sí: hipertensión arterial primaria o esencial en personas de 15 años y más
 
 **Revisado**
-Septiembre 2026
+Diciembre 2026
 
 </div>
 
@@ -40,11 +40,11 @@ Septiembre 2026
 
 La hipertensión arterial (HTA) es la **elevación persistente de la presión arterial** sobre el umbral a partir del cual el tratamiento reduce los eventos cardiovasculares. El riesgo aumenta de forma **continua** desde ~ 115/75 mmHg, así que los umbrales son convenciones.
 
-| Categoría | ESC 2024 (PA en consulta) | AHA/ACC 2025 |
-|---|---|---|
-| **No elevada / normal** | < 120/70 | < 120/80 |
-| **Elevada** | PAS 120–139 o PAD 70–89 | PAS 120–129 y PAD < 80 |
-| **Hipertensión** | **≥ 140/90** | **Etapa 1**: 130–139 o 80–89 · **Etapa 2**: ≥ 140 o ≥ 90 |
+| Categoría | ESC 2024 (PA en consulta) | AHA/ACC 2025 | ISH 2026 (consulta estandarizada) |
+|---|---|---|---|
+| **No elevada / normal** | < 120/70 | < 120/80 | < 130/80 |
+| **Elevada** | PAS 120–139 o PAD 70–89 | PAS 120–129 y PAD < 80 | **130–139/80–89** (reemplaza a "normal alta") |
+| **Hipertensión** | **≥ 140/90** | **Etapa 1**: 130–139 o 80–89 · **Etapa 2**: ≥ 140 o ≥ 90 | **≥ 140/90** |
 
 En **Chile** (guía GES y programa HEARTS) se usa el umbral **≥ 140/90 mmHg**.
 
@@ -249,10 +249,19 @@ flowchart TD
 |---|---|---|
 | **ESC 2024** | **PAS 120–129 mmHg** y PAD 70–79 | Si no se tolera: "tan baja como sea razonablemente posible". En ≥ 85 años, frágiles o con hipotensión ortostática, individualizar |
 | **AHA/ACC 2025** | **< 130/80 mmHg** | Considerar **PAS < 120** en pacientes seleccionados de alto riesgo |
+| **ISH 2026** | Atención esencial **< 140/90**; atención óptima **< 130/80** en la mayoría | Individualizar por fragilidad y tolerancia; la edad sola no impide una meta más baja |
 | **HEARTS Chile / PSCV** | **< 140/90 mmHg** | **< 130/80** con **diabetes**, **ERC** o **enfermedad cardiovascular**; **< 150/90** en **≥ 80 años** |
 | **KDIGO 2021 (ERC)** | **PAS < 120** si se tolera | Con medición estandarizada |
 
 ### ¿Cuándo iniciar fármacos?
+
+!!! guia "ISH 2026: atención esencial y atención óptima"
+    - La guía global de la ISH separa la **atención esencial** (el mínimo para todos) de la **atención óptima** (lo que se agrega si hay recursos).
+    - **Medición estandarizada** en consulta y en domicilio (equipo validado, manguito adecuado, reposo, postura y protocolo definido). **No** usar lecturas casuales para diagnosticar ni ajustar el tratamiento. En la atención óptima, la **automedición domiciliaria estandarizada** es el método principal.
+    - **Umbral de fármacos**: **140/90** en la atención esencial; **130/80** en la óptima para la mayoría. Con riesgo alto, partir sin demora; con riesgo bajo, tras **3 meses** de estilo de vida.
+    - **Inicio**: en la mayoría de los hipertensos, **dos fármacos en un solo comprimido**. En la PA elevada (130–139/80–89), si se trata, suele bastar la **monoterapia**.
+    - **Adherencia**: la falta de adherencia es un factor de riesgo frecuente y modificable; revisarla en cada control y antes de subir el tratamiento.
+    - **Trabajo en equipo**: enfermeras, químicos farmacéuticos y otros profesionales formados pueden manejar la mayoría de los casos con protocolos, como en HEARTS.
 
 | Situación | Conducta |
 |---|---|
@@ -344,7 +353,7 @@ flowchart TD
 2. Buscar **causas secundarias** (hiperaldosteronismo, SAHOS, ERC, estenosis renal).
 3. **Espironolactona 25–50 mg/día** como cuarto fármaco (la más eficaz; estudio PATHWAY-2), con control de K⁺ y creatinina. Alternativas: amilorida, bisoprolol, doxazosina.
 4. Pasar la tiazida a **clortalidona** o a un diurético de asa si la TFGe es < 30.
-5. Derivar a especialista. **Denervación renal** en pacientes seleccionados en centros con experiencia (ESC 2024). Hay fármacos nuevos en desarrollo o recién aprobados en algunos países (antagonistas de endotelina como aprocitentán e inhibidores de la aldosterona sintasa).
+5. Derivar a especialista. **Denervación renal** en pacientes seleccionados en centros con experiencia (ESC 2024, ISH 2026). Hay fármacos nuevos recién aprobados en algunos países, que la ISH 2026 incluye como opciones para la HTA difícil de controlar: **antagonistas de endotelina** (aprocitentán), **inhibidores de la aldosterona sintasa** y **antagonistas no esteroideos del receptor de mineralocorticoides**.
 
 ## Complicaciones
 
@@ -411,3 +420,4 @@ flowchart TD
 10. Lewington S, et al. Age-specific relevance of usual blood pressure to vascular mortality: a meta-analysis of individual data for one million adults in 61 prospective studies. *Lancet.* 2002;360:1903–1913.
 11. Williams B, et al. Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2). *Lancet.* 2015;386:2059–2068.
 12. Ma J, Chen X. Advances in pathogenesis and treatment of essential hypertension. *Front Cardiovasc Med.* 2022;9:1003852. doi:[10.3389/fcvm.2022.1003852](https://doi.org/10.3389/fcvm.2022.1003852)
+13. Stergiou GS, Kario K, Aristizabal D, et al. 2026 International Society of Hypertension Global Hypertension Practice Guidelines. *J Hypertens.* 2026;44:2157–2188. doi:[10.1097/HJH.0000000000004451](https://doi.org/10.1097/HJH.0000000000004451)

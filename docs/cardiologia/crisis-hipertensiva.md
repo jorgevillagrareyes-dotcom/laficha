@@ -16,13 +16,13 @@ Cardiología · Nefrología · Urgencias
 ESC 2024 (presión arterial elevada e hipertensión) · Documento de posición ESC sobre emergencias hipertensivas 2019
 
 **Otras fuentes**
-AHA/ACC 2025 · Documento de la British and Irish Hypertension Society 2023 · AHA/ASA ACV isquémico 2026 y hemorragia intracerebral 2022
+AHA/ACC 2025 · Documento de la British and Irish Hypertension Society 2023 · AHA/ASA ACV isquémico 2026 y hemorragia intracerebral 2026 · ISH 2026
 
 **EUNACOM**
 1.09.2.002 Crisis hipertensivas, emergencias hipertensivas: diagnóstico específico, tratamiento inicial, seguimiento completo
 
 **Revisado**
-Noviembre 2026
+Diciembre 2026
 
 </div>
 
@@ -200,7 +200,7 @@ El objetivo es **buscar daño agudo de órgano** con la clínica y exámenes dir
 | **ACV isquémico**, candidato a trombólisis | **< 185/110** antes y **< 180/105** por 24 horas después | Labetalol, nicardipino |
 | **ACV isquémico**, tras la trombectomía | **< 180/105**; **no** bajar la PAS a < 140 (peor evolución funcional) | Labetalol, nicardipino |
 | **ACV isquémico**, sin trombólisis | Tratar solo si **> 220/120**; bajar la PA media ~ **15 %** en 24 horas | Labetalol, nicardipino |
-| **Hemorragia intracerebral** | Con PAS 150–220: bajar a **~ 140 mmHg** (rango 130–150) en la primera hora; **evitar < 130** | Labetalol, nicardipino |
+| **Hemorragia intracerebral** | Con PAS 140–220: bajar a **130–140 mmHg** en los primeros **30–60 min** de tratamiento (AHA/ASA 2026); **evitar < 130**; con PAS > 220, más lento | Labetalol, nicardipino |
 | **HTA maligna** con o sin microangiopatía o LRA | Bajar la PA media **20–25 %** en varias horas | **Labetalol**, **nicardipino**, urapidilo |
 | **Preeclampsia grave / eclampsia** | **PAS < 160 y PAD < 105–110 mmHg** | **Labetalol** EV, **nifedipino** oral de liberación rápida o **hidralazina** EV + **sulfato de magnesio**; interrupción del embarazo según obstetricia |
 | **Feocromocitoma**, **cocaína** o anfetaminas | Bajar la PA media 20–25 % | **Fentolamina**, urapidilo o nicardipino; **benzodiazepinas** en la intoxicación por cocaína. **No usar betabloqueador solo** (estimulación alfa sin oposición) |
@@ -269,5 +269,5 @@ El objetivo es **buscar daño agudo de órgano** con la clínica y exámenes dir
 3. Kulkarni S, et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. *J Hum Hypertens.* 2023;37:863. doi:[10.1038/s41371-022-00776-9](https://doi.org/10.1038/s41371-022-00776-9)
 4. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults. 2025. [Resumen en JACC](https://www.jacc.org/doi/10.1016/j.jacc.2025.07.010)
 5. Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* 2026;57(8):e316–e436.
-6. Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage. *Stroke.* 2022;53:e282–e361.
+6. Ziai WC, Sheth KN, Mack WJ, et al. 2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. *Stroke.* Publicado en línea el 17 de diciembre de 2026. [PubMed](https://pubmed.ncbi.nlm.nih.gov/43202381/)
 7. Amraoui F, van den Born BJH. Funduscopy in hypertensive emergencies: Detecting flames in the cotton fields. *J Clin Hypertens.* 2021;23:172. doi:[10.1111/jch.14063](https://doi.org/10.1111/jch.14063)
